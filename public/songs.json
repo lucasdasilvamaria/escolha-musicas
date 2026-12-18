@@ -1,935 +1,5225 @@
 [
-{
-"id": "a-alegria",
-"title": "A Alegria",
-"sub": "",
-"aliases": [
-"A Alegria"
-],
-"fixed": false
-},
-{
-"id": "a-ele-a-gloria-diante-do-trono",
-"title": "A Ele a Glória",
-"sub": "Diante do Trono",
-"aliases": [
-"A Ele a Glória",
-"Diante do Trono - A Ele a Glória (1).pdf"
-],
-"fixed": false
-},
-{
-"id": "a-formiga-3-palavrinhas",
-"title": "A Formiga",
-"sub": "3 Palavrinhas",
-"aliases": [
-"3 Palavrinhas - A Formiga"
-],
-"fixed": false
-},
-{
-"id": "a-majestade-do-senhor",
-"title": "A Majestade do Senhor",
-"sub": "",
-"aliases": [
-"A Majestade do Senhor"
-],
-"fixed": false
-},
-{
-"id": "aclame-ao-senhor",
-"title": "Aclame ao Senhor",
-"sub": "",
-"aliases": [
-"Aclame ao Senhor"
-],
-"fixed": false
-},
-{
-"id": "agnus-dei",
-"title": "Agnus Dei",
-"sub": "",
-"aliases": [
-"Agnus Dei"
-],
-"fixed": false
-},
-{
-"id": "ah-eu-amo-a-cristo",
-"title": "Ah! Eu amo a Cristo!",
-"sub": "",
-"aliases": [
-"Ah! Eu amo a Cristo!"
-],
-"fixed": false
-},
-{
-"id": "alfa-e-omega-asaph-borba",
-"title": "Alfa e Ômega",
-"sub": "Asaph Borba",
-"aliases": [
-"Alfa e Omega"
-],
-"fixed": false
-},
-{
-"id": "alto-preco",
-"title": "Alto Preço",
-"sub": "",
-"aliases": [
-"Alto Preço"
-],
-"fixed": false
-},
-{
-"id": "ao-deus-grandioso",
-"title": "Ao Deus Grandioso",
-"sub": "",
-"aliases": [
-"Ao Deus Grandioso"
-],
-"fixed": false
-},
-{
-"id": "ao-estar-ante-ti",
-"title": "Ao Estar Ante Ti",
-"sub": "",
-"aliases": [
-"Ao Estar Ante Ti"
-],
-"fixed": false
-},
-{
-"id": "ao-unico",
-"title": "Ao Único",
-"sub": "",
-"aliases": [
-"Ao Único.docx"
-],
-"fixed": false
-},
-{
-"id": "bendito-seja-deus",
-"title": "Bendito Seja Deus",
-"sub": "",
-"aliases": [
-"Bendito Seja Deus"
-],
-"fixed": false
-},
-{
-"id": "bondade-de-deus",
-"title": "Bondade de Deus",
-"sub": "",
-"aliases": [
-"Bondade de Deus"
-],
-"fixed": false
-},
-{
-"id": "cancao-do-apocalipse",
-"title": "Canção do Apocalipse",
-"sub": "",
-"aliases": [
-"Canção do Apocalipse CIFRADA (1)"
-],
-"fixed": false
-},
-{
-"id": "castelo-forte",
-"title": "Castelo Forte",
-"sub": "",
-"aliases": [
-"Castelo Forte CIFRADA (1).pdf"
-],
-"fixed": false
-},
-{
-"id": "chamada-final",
-"title": "Chamada Final",
-"sub": "",
-"aliases": [
-"Chamada Final"
-],
-"fixed": false
-},
-{
-"id": "colossenses-1",
-"title": "Colossenses 1",
-"sub": "",
-"aliases": [
-"Colossenses 1"
-],
-"fixed": false
-},
-{
-"id": "como-posso-glorificar-a-deus",
-"title": "Como Posso Glorificar a Deus?",
-"sub": "",
-"aliases": [
-"Como Posso Glorificar a Deus?.docx"
-],
-"fixed": false
-},
-{
-"id": "conta-as-bencaos",
-"title": "Conta as Bênçãos",
-"sub": "",
-"aliases": [
-"Conta as Bençãos"
-],
-"fixed": false
-},
-{
-"id": "coracao-igual-ao-teu",
-"title": "Coração Igual ao Teu",
-"sub": "",
-"aliases": [
-"Coração Igual Ao Teu"
-],
-"fixed": false
-},
-{
-"id": "dedicacao-pessoal",
-"title": "Dedicação Pessoal",
-"sub": "",
-"aliases": [
-"Dedicação Pessoal.docx"
-],
-"fixed": false
-},
-{
-"id": "deus-pode-fazer-todas-as-coisas",
-"title": "Deus Pode Fazer Todas as Coisas",
-"sub": "",
-"aliases": [
-"Deus Pode Fazer Todas as Coisas"
-],
-"fixed": false
-},
-{
-"id": "e-o-teu-povo",
-"title": "É o Teu Povo",
-"sub": "",
-"aliases": [
-"É o Teu Povo"
-],
-"fixed": false
-},
-{
-"id": "efesios-1-projeto-sola",
-"title": "Efésios 1",
-"sub": "Projeto Sola",
-"aliases": [
-"Efesios 1"
-],
-"fixed": false
-},
-{
-"id": "em-espirito-e-em-verdade",
-"title": "Em Espírito e em Verdade",
-"sub": "",
-"aliases": [
-"Em Espírito e Em Verdade"
-],
-"fixed": false
-},
-{
-"id": "em-espirito-em-verdade-meu-prazer",
-"title": "Em Espírito, em Verdade (Meu Prazer)",
-"sub": "",
-"aliases": [
-"Em Espírito, Em Verdade",
-"Meu  Prazer"
-],
-"fixed": false
-},
-{
-"id": "entrega",
-"title": "Entrega",
-"sub": "",
-"aliases": [
-"Entrega"
-],
-"fixed": false
-},
-{
-"id": "envia-avivamento",
-"title": "Envia Avivamento",
-"sub": "",
-"aliases": [
-"Envia Avivamento.docx"
-],
-"fixed": false
-},
-{
-"id": "es-o-rei-que-vem",
-"title": "És o Rei que Vem",
-"sub": "",
-"aliases": [
-"És o Rei Que Vem.docx"
-],
-"fixed": false
-},
-{
-"id": "estatua-de-sal-3-palavrinhas",
-"title": "Estátua de Sal",
-"sub": "3 Palavrinhas",
-"aliases": [
-"3 Palavrinhas - Estátua de Sal"
-],
-"fixed": false
-},
-{
-"id": "eu-me-rendo",
-"title": "Eu Me Rendo",
-"sub": "",
-"aliases": [
-"Eu Me Rendo"
-],
-"fixed": false
-},
-{
-"id": "exodo",
-"title": "Êxodo",
-"sub": "",
-"aliases": [
-"Êxodo"
-],
-"fixed": false
-},
-{
-"id": "firmeza-na-fe",
-"title": "Firmeza na Fé",
-"sub": "",
-"aliases": [
-"Firmeza na Fé",
-"Firmeza na fé"
-],
-"fixed": false
-},
-{
-"id": "grande-deus",
-"title": "Grande Deus",
-"sub": "",
-"aliases": [
-"Grande Deus"
-],
-"fixed": true
-},
-{
-"id": "grande-e-o-senhor",
-"title": "Grande é o Senhor",
-"sub": "",
-"aliases": [
-"Grande é o Senhor"
-],
-"fixed": false
-},
-{
-"id": "gratidao",
-"title": "Gratidão",
-"sub": "",
-"aliases": [
-"Gratidão"
-],
-"fixed": false
-},
-{
-"id": "hnc-11-trindade-santissima",
-"title": "HNC 11 – Trindade Santíssima",
-"sub": "",
-"aliases": [
-"Hino 11 - Trindade Santíssima"
-],
-"fixed": false
-},
-{
-"id": "hnc-133-aspiracao-a-santidade",
-"title": "HNC 133 – Aspiração à Santidade",
-"sub": "",
-"aliases": [
-"Aspiração a Santidade",
-"Aspiração à Santidade"
-],
-"fixed": false
-},
-{
-"id": "hnc-177-firme-nas-promessas",
-"title": "HNC 177 – Firme nas Promessas",
-"sub": "",
-"aliases": [
-"FIRME NAS PROMESSAS"
-],
-"fixed": false
-},
-{
-"id": "hnc-19-rei-sublime",
-"title": "HNC 19 – Rei Sublime",
-"sub": "",
-"aliases": [
-"HNC 019 – Rei Sublime"
-],
-"fixed": false
-},
-{
-"id": "hnc-221-um-vaso-de-bencao",
-"title": "HNC 221 – Um Vaso de Bênção",
-"sub": "",
-"aliases": [
-"HNC 221 Um Vaso de Bênção"
-],
-"fixed": false
-},
-{
-"id": "hnc-224-consagracao",
-"title": "HNC 224 – Consagração",
-"sub": "",
-"aliases": [
-"Hino 224: Consagração"
-],
-"fixed": false
-},
-{
-"id": "hnc-266-rude-cruz",
-"title": "HNC 266 – Rude Cruz",
-"sub": "",
-"aliases": [
-"Hino 266 - Rude Cruz"
-],
-"fixed": false
-},
-{
-"id": "hnc-3-a-igreja-em-adoracao",
-"title": "HNC 3 – A Igreja em Adoração",
-"sub": "",
-"aliases": [
-"A Igreja Em Adoração",
-"HNC 003 – A Igreja em Adoração"
-],
-"fixed": false
-},
-{
-"id": "hnc-351-belas-palavras-de-vida",
-"title": "HNC 351 – Belas Palavras de Vida",
-"sub": "",
-"aliases": [
-"351 BELAS PALAVRAS DE VIDA.docx"
-],
-"fixed": false
-},
-{
-"id": "hnc-41-louvor-pela-graca-divina",
-"title": "HNC 41 – Louvor pela Graça Divina",
-"sub": "",
-"aliases": [
-"Louvor Pela Graça Divina"
-],
-"fixed": false
-},
-{
-"id": "hnc-60-ofertorio",
-"title": "HNC 60 – Ofertório",
-"sub": "",
-"aliases": [
-"Ofertório"
-],
-"fixed": false
-},
-{
-"id": "hnc-61-acoes-de-graca",
-"title": "HNC 61 – Ações de Graça",
-"sub": "",
-"aliases": [
-"Hino 61 - Ações de Graça"
-],
-"fixed": false
-},
-{
-"id": "hnc-67-coracao-quebrantado",
-"title": "HNC 67 – Coração Quebrantado",
-"sub": "",
-"aliases": [
-"67 CORAÇÃO QUEBRANTADO"
-],
-"fixed": false
-},
-{
-"id": "hnc-71-perdao",
-"title": "HNC 71 – Perdão",
-"sub": "",
-"aliases": [
-"HNC 071 – Perdão",
-"Perdão (hino 071)"
-],
-"fixed": false
-},
-{
-"id": "hnc-93-firmeza-na-fe",
-"title": "HNC 93 – Firmeza na Fé",
-"sub": "",
-"aliases": [
-"HNC 93 Firmeza na fé"
-],
-"fixed": false
-},
-{
-"id": "igreja-gloriosa",
-"title": "Igreja Gloriosa",
-"sub": "",
-"aliases": [
-"Igreja Gloriosa"
-],
-"fixed": false
-},
-{
-"id": "infinitamente-mais",
-"title": "Infinitamente Mais",
-"sub": "",
-"aliases": [
-"Infinitamente Mais"
-],
-"fixed": false
-},
-{
-"id": "isaias-53",
-"title": "Isaías 53",
-"sub": "",
-"aliases": [
-"Isaías 53"
-],
-"fixed": false
-},
-{
-"id": "jesus-em-tua-presenca",
-"title": "Jesus, em Tua Presença",
-"sub": "",
-"aliases": [
-"Jesus, em Tua Presença"
-],
-"fixed": false
-},
-{
-"id": "leia-a-biblia-3-palavrinhas",
-"title": "Leia a Bíblia",
-"sub": "3 Palavrinhas",
-"aliases": [
-"3 Palavrinhas - Leia a Bíblia"
-],
-"fixed": false
-},
-{
-"id": "mais-perto-quero-estar",
-"title": "Mais Perto Quero Estar",
-"sub": "",
-"aliases": [
-"Mais Perto Quero Estar"
-],
-"fixed": false
-},
-{
-"id": "maranata-ministerio-avivah",
-"title": "Maranata",
-"sub": "Ministério Avivah",
-"aliases": [
-"Maranata"
-],
-"fixed": false
-},
-{
-"id": "maravilhosa-graca-this-is-amazing-grace",
-"title": "Maravilhosa Graça",
-"sub": "This is Amazing Grace",
-"aliases": [
-"Maravilhosa Graça"
-],
-"fixed": false
-},
-{
-"id": "maravilhosa-graca-projeto-sola",
-"title": "Maravilhosa Graça",
-"sub": "Projeto Sola",
-"aliases": [
-"Projeto Sola - Maravilhosa Graça"
-],
-"fixed": true
-},
-{
-"id": "me-derramar",
-"title": "Me Derramar",
-"sub": "",
-"aliases": [
-"Me Derramar.docx"
-],
-"fixed": true
-},
-{
-"id": "meu-coracao-e-teu",
-"title": "Meu Coração É Teu",
-"sub": "",
-"aliases": [
-"Meu Coração É Teu"
-],
-"fixed": false
-},
-{
-"id": "muitos-virao-te-louvar",
-"title": "Muitos Virão Te Louvar",
-"sub": "",
-"aliases": [
-"Muitos Virão te louvar"
-],
-"fixed": false
-},
-{
-"id": "nada-alem-do-sangue",
-"title": "Nada Além do Sangue",
-"sub": "",
-"aliases": [
-"Nada Além do Sangue"
-],
-"fixed": false
-},
-{
-"id": "nao-posso-ver-deus",
-"title": "Não Posso Ver Deus",
-"sub": "",
-"aliases": [
-"Não Posso Ver Deus"
-],
-"fixed": false
-},
-{
-"id": "nome-sobre-todo-nome",
-"title": "Nome Sobre Todo Nome",
-"sub": "",
-"aliases": [
-"Nome Sobre Todo Nome"
-],
-"fixed": false
-},
-{
-"id": "o-amor-de-deus-paulo-cesar-baruk",
-"title": "O Amor de Deus",
-"sub": "Paulo César Baruk",
-"aliases": [
-"O Amor de Deus"
-],
-"fixed": false
-},
-{
-"id": "o-bondoso-amigo",
-"title": "O Bondoso Amigo",
-"sub": "",
-"aliases": [
-"O Bondoso Amigo"
-],
-"fixed": false
-},
-{
-"id": "o-maior-mandamento",
-"title": "O Maior Mandamento",
-"sub": "",
-"aliases": [
-"O Maior Mandamento"
-],
-"fixed": false
-},
-{
-"id": "o-meu-querer",
-"title": "O Meu Querer",
-"sub": "",
-"aliases": [
-"O Meu Querer"
-],
-"fixed": false
-},
-{
-"id": "o-que-e-um-sacramento",
-"title": "O Que É um Sacramento?",
-"sub": "",
-"aliases": [
-"O Que É Um Sacramento"
-],
-"fixed": false
-},
-{
-"id": "oferta-de-amor",
-"title": "Oferta de Amor",
-"sub": "",
-"aliases": [
-"Oferta de Amor"
-],
-"fixed": false
-},
-{
-"id": "os-dez-mandamentos",
-"title": "Os Dez Mandamentos",
-"sub": "",
-"aliases": [
-"Os Dez Mandamentos"
-],
-"fixed": false
-},
-{
-"id": "os-guerreiros-se-preparam",
-"title": "Os Guerreiros Se Preparam",
-"sub": "",
-"aliases": [
-"Os Guerreiros Se Preparam"
-],
-"fixed": false
-},
-{
-"id": "ousado-amor-isaias-saad",
-"title": "Ousado Amor",
-"sub": "Isaías Saad",
-"aliases": [
-"Isaías Saad - Ousado Amor"
-],
-"fixed": false
-},
-{
-"id": "poder-pra-salvar",
-"title": "Poder pra Salvar",
-"sub": "",
-"aliases": [
-"Poder pra Salvar"
-],
-"fixed": false
-},
-{
-"id": "poderoso-deus",
-"title": "Poderoso Deus",
-"sub": "",
-"aliases": [
-"Poderoso Deus"
-],
-"fixed": false
-},
-{
-"id": "por-dentro-fora-alto-embaixo-3-palavrinhas",
-"title": "Por Dentro, Fora, Alto, Embaixo",
-"sub": "3 Palavrinhas",
-"aliases": [
-"Por Dentro, Fora, Alto, Embaixo"
-],
-"fixed": false
-},
-{
-"id": "porque-ele-vive",
-"title": "Porque Ele Vive",
-"sub": "",
-"aliases": [
-"Porque Ele Vive"
-],
-"fixed": false
-},
-{
-"id": "preciso-de-ti",
-"title": "Preciso de Ti",
-"sub": "",
-"aliases": [
-"Preciso de Ti"
-],
-"fixed": false
-},
-{
-"id": "quebrantado",
-"title": "Quebrantado",
-"sub": "",
-"aliases": [
-"Quebrantado.docx"
-],
-"fixed": false
-},
-{
-"id": "quebrantado-vineyard",
-"title": "Quebrantado",
-"sub": "Vineyard",
-"aliases": [
-"Vineyard - Quebrantado"
-],
-"fixed": false
-},
-{
-"id": "recebe-a-honra",
-"title": "Recebe a Honra",
-"sub": "",
-"aliases": [
-"Recebe a Honra"
-],
-"fixed": false
-},
-{
-"id": "rei-das-nacoes",
-"title": "Rei das Nações",
-"sub": "",
-"aliases": [
-"Rei Das Nações"
-],
-"fixed": false
-},
-{
-"id": "santo-pra-sempre",
-"title": "Santo pra Sempre",
-"sub": "",
-"aliases": [
-"Santo Pra Sempre"
-],
-"fixed": false
-},
-{
-"id": "seguranca-e-alegria",
-"title": "Segurança e Alegria",
-"sub": "",
-"aliases": [
-"Segurança e Alegria"
-],
-"fixed": false
-},
-{
-"id": "sola-gratia",
-"title": "Sola Gratia",
-"sub": "",
-"aliases": [
-"Sola Gratia.docx"
-],
-"fixed": false
-},
-{
-"id": "te-agradeco-purples",
-"title": "Te Agradeço",
-"sub": "Purples",
-"aliases": [
-"Purples - Te Agradeço"
-],
-"fixed": true
-},
-{
-"id": "te-agradeco-diante-do-trono",
-"title": "Te Agradeço",
-"sub": "Diante do Trono",
-"aliases": [
-"Diante do Trono - Te Agradeço"
-],
-"fixed": true
-},
-{
-"id": "te-amo-o-deus",
-"title": "Te Amo, Ó Deus",
-"sub": "",
-"aliases": [
-"Te Amo Óh Deus"
-],
-"fixed": true
-},
-{
-"id": "tetelestai",
-"title": "Tetelestai",
-"sub": "",
-"aliases": [
-"Tetelestai"
-],
-"fixed": false
-},
-{
-"id": "teus-altares",
-"title": "Teus Altares",
-"sub": "",
-"aliases": [
-"Teus Altares.docx"
-],
-"fixed": false
-},
-{
-"id": "tu-es-fiel",
-"title": "Tu És Fiel",
-"sub": "",
-"aliases": [
-"TU ES FIEL (ton G).docx"
-],
-"fixed": false
-},
-{
-"id": "tu-es-santo",
-"title": "Tu és Santo",
-"sub": "",
-"aliases": [
-"Tu és Santo"
-],
-"fixed": false
-},
-{
-"id": "tu-es-soberano",
-"title": "Tu És Soberano",
-"sub": "",
-"aliases": [
-"Tu És Soberano"
-],
-"fixed": false
-},
-{
-"id": "tua-obra-em-nos",
-"title": "Tua Obra em Nós",
-"sub": "",
-"aliases": [
-"Tua Obra em Nós"
-],
-"fixed": false
-},
-{
-"id": "tudo-entregarei",
-"title": "Tudo Entregarei",
-"sub": "",
-"aliases": [
-"Tudo Entregarei"
-],
-"fixed": false
-},
-{
-"id": "vem-de-ti-senhor",
-"title": "Vem de Ti Senhor",
-"sub": "",
-"aliases": [
-"Vem de Ti Senhor"
-],
-"fixed": false
-},
-{
-"id": "vem-esta-e-a-hora-vineyard",
-"title": "Vem, Esta É a Hora",
-"sub": "Vineyard",
-"aliases": [
-"Vem, Esta é a Hora"
-],
-"fixed": false
-},
-{
-"id": "vencedores",
-"title": "Vencedores",
-"sub": "",
-"aliases": [
-"Vencedores"
-],
-"fixed": false
-},
-{
-"id": "vim-para-adorar-te",
-"title": "Vim Para Adorar-Te",
-"sub": "",
-"aliases": [
-"Vim Para Adorar-Te"
-],
-"fixed": false
-},
-{
-"id": "vinho-e-pao",
-"title": "Vinho e Pão",
-"sub": "",
-"aliases": [
-"Vinho e Pão"
-],
-"fixed": false
-}
+ {
+  "id": "a-alegria",
+  "title": "A Alegria",
+  "sub": "",
+  "aliases": [
+   "A Alegria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "a-ele-a-gloria-diante-do-trono",
+  "title": "A Ele a Glória",
+  "sub": "Diante do Trono",
+  "aliases": [
+   "A Ele a Glória",
+   "Diante do Trono - A Ele a Glória (1).pdf"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "a-formiga-3-palavrinhas",
+  "title": "A Formiga",
+  "sub": "3 Palavrinhas",
+  "aliases": [
+   "3 Palavrinhas - A Formiga"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "a-majestade-do-senhor",
+  "title": "A Majestade do Senhor",
+  "sub": "",
+  "aliases": [
+   "A Majestade do Senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "aclame-ao-senhor",
+  "title": "Aclame ao Senhor",
+  "sub": "",
+  "aliases": [
+   "Aclame ao Senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "agnus-dei",
+  "title": "Agnus Dei",
+  "sub": "",
+  "aliases": [
+   "Agnus Dei"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "ah-eu-amo-a-cristo",
+  "title": "Ah! Eu amo a Cristo!",
+  "sub": "",
+  "aliases": [
+   "Ah! Eu amo a Cristo!"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "alfa-e-omega-asaph-borba",
+  "title": "Alfa e Ômega",
+  "sub": "Asaph Borba",
+  "aliases": [
+   "Alfa e Omega"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "alto-preco",
+  "title": "Alto Preço",
+  "sub": "",
+  "aliases": [
+   "Alto Preço"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "ao-deus-grandioso",
+  "title": "Ao Deus Grandioso",
+  "sub": "",
+  "aliases": [
+   "Ao Deus Grandioso"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "ao-estar-ante-ti",
+  "title": "Ao Estar Ante Ti",
+  "sub": "",
+  "aliases": [
+   "Ao Estar Ante Ti"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "ao-unico",
+  "title": "Ao Único",
+  "sub": "",
+  "aliases": [
+   "Ao Único.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "bendito-seja-deus",
+  "title": "Bendito Seja Deus",
+  "sub": "",
+  "aliases": [
+   "Bendito Seja Deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "bondade-de-deus",
+  "title": "Bondade de Deus",
+  "sub": "",
+  "aliases": [
+   "Bondade de Deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "cancao-do-apocalipse",
+  "title": "Canção do Apocalipse",
+  "sub": "",
+  "aliases": [
+   "Canção do Apocalipse CIFRADA (1)"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "castelo-forte",
+  "title": "Castelo Forte",
+  "sub": "",
+  "aliases": [
+   "Castelo Forte CIFRADA (1).pdf"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "chamada-final",
+  "title": "Chamada Final",
+  "sub": "",
+  "aliases": [
+   "Chamada Final"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "colossenses-1",
+  "title": "Colossenses 1",
+  "sub": "",
+  "aliases": [
+   "Colossenses 1"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "como-posso-glorificar-a-deus",
+  "title": "Como Posso Glorificar a Deus?",
+  "sub": "",
+  "aliases": [
+   "Como Posso Glorificar a Deus?.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "conta-as-bencaos",
+  "title": "Conta as Bênçãos",
+  "sub": "",
+  "aliases": [
+   "Conta as Bençãos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "coracao-igual-ao-teu",
+  "title": "Coração Igual ao Teu",
+  "sub": "",
+  "aliases": [
+   "Coração Igual Ao Teu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "dedicacao-pessoal",
+  "title": "Dedicação Pessoal",
+  "sub": "",
+  "aliases": [
+   "Dedicação Pessoal.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "deus-pode-fazer-todas-as-coisas",
+  "title": "Deus Pode Fazer Todas as Coisas",
+  "sub": "",
+  "aliases": [
+   "Deus Pode Fazer Todas as Coisas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "e-o-teu-povo",
+  "title": "É o Teu Povo",
+  "sub": "",
+  "aliases": [
+   "É o Teu Povo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "efesios-1-projeto-sola",
+  "title": "Efésios 1",
+  "sub": "Projeto Sola",
+  "aliases": [
+   "Efesios 1"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "em-espirito-e-em-verdade",
+  "title": "Em Espírito e em Verdade",
+  "sub": "",
+  "aliases": [
+   "Em Espírito e Em Verdade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "em-espirito-em-verdade-meu-prazer",
+  "title": "Em Espírito, em Verdade (Meu Prazer)",
+  "sub": "",
+  "aliases": [
+   "Em Espírito, Em Verdade",
+   "Meu  Prazer"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "entrega",
+  "title": "Entrega",
+  "sub": "",
+  "aliases": [
+   "Entrega"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "envia-avivamento",
+  "title": "Envia Avivamento",
+  "sub": "",
+  "aliases": [
+   "Envia Avivamento.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "es-o-rei-que-vem",
+  "title": "És o Rei que Vem",
+  "sub": "",
+  "aliases": [
+   "És o Rei Que Vem.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "estatua-de-sal-3-palavrinhas",
+  "title": "Estátua de Sal",
+  "sub": "3 Palavrinhas",
+  "aliases": [
+   "3 Palavrinhas - Estátua de Sal"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "eu-me-rendo",
+  "title": "Eu Me Rendo",
+  "sub": "",
+  "aliases": [
+   "Eu Me Rendo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "exodo",
+  "title": "Êxodo",
+  "sub": "",
+  "aliases": [
+   "Êxodo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "firmeza-na-fe",
+  "title": "Firmeza na Fé",
+  "sub": "",
+  "aliases": [
+   "Firmeza na Fé",
+   "Firmeza na fé"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "grande-deus",
+  "title": "Grande Deus",
+  "sub": "",
+  "aliases": [
+   "Grande Deus"
+  ],
+  "fixed": true
+ },
+ {
+  "id": "grande-e-o-senhor",
+  "title": "Grande é o Senhor",
+  "sub": "",
+  "aliases": [
+   "Grande é o Senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "gratidao",
+  "title": "Gratidão",
+  "sub": "",
+  "aliases": [
+   "Gratidão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-11-trindade-santissima",
+  "title": "HNC 11 – Trindade Santíssima",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Hino 11 - Trindade Santíssima"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-133-aspiracao-a-santidade",
+  "title": "HNC 133 – Aspiração à Santidade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Aspiração a Santidade",
+   "Aspiração à Santidade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-177-firme-nas-promessas",
+  "title": "HNC 177 – Firme nas Promessas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "FIRME NAS PROMESSAS"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-19-rei-sublime",
+  "title": "HNC 19 – Rei Sublime",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "HNC 019 – Rei Sublime"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-221-um-vaso-de-bencao",
+  "title": "HNC 221 – Um Vaso de Bênção",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "HNC 221 Um Vaso de Bênção"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-224-consagracao",
+  "title": "HNC 224 – Consagração",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Hino 224: Consagração"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-266-rude-cruz",
+  "title": "HNC 266 – Rude Cruz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Hino 266 - Rude Cruz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-3-a-igreja-em-adoracao",
+  "title": "HNC 3 – A Igreja em Adoração",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "A Igreja Em Adoração",
+   "HNC 003 – A Igreja em Adoração"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-351-belas-palavras-de-vida",
+  "title": "HNC 351 – Belas Palavras de Vida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "351 BELAS PALAVRAS DE VIDA.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-41-louvor-pela-graca-divina",
+  "title": "HNC 41 – Louvor pela Graça Divina",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Louvor Pela Graça Divina"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-60-ofertorio",
+  "title": "HNC 60 – Ofertório",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Ofertório"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-61-acoes-de-graca",
+  "title": "HNC 61 – Ações de Graça",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "Hino 61 - Ações de Graça"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-67-coracao-quebrantado",
+  "title": "HNC 67 – Coração Quebrantado",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "67 CORAÇÃO QUEBRANTADO"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-71-perdao",
+  "title": "HNC 71 – Perdão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "HNC 071 – Perdão",
+   "Perdão (hino 071)"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-93-firmeza-na-fe",
+  "title": "HNC 93 – Firmeza na Fé",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "HNC 93 Firmeza na fé"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "igreja-gloriosa",
+  "title": "Igreja Gloriosa",
+  "sub": "",
+  "aliases": [
+   "Igreja Gloriosa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "infinitamente-mais",
+  "title": "Infinitamente Mais",
+  "sub": "",
+  "aliases": [
+   "Infinitamente Mais"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "isaias-53",
+  "title": "Isaías 53",
+  "sub": "",
+  "aliases": [
+   "Isaías 53"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "jesus-em-tua-presenca",
+  "title": "Jesus, em Tua Presença",
+  "sub": "",
+  "aliases": [
+   "Jesus, em Tua Presença"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "leia-a-biblia-3-palavrinhas",
+  "title": "Leia a Bíblia",
+  "sub": "3 Palavrinhas",
+  "aliases": [
+   "3 Palavrinhas - Leia a Bíblia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "mais-perto-quero-estar",
+  "title": "Mais Perto Quero Estar",
+  "sub": "",
+  "aliases": [
+   "Mais Perto Quero Estar"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "maranata-ministerio-avivah",
+  "title": "Maranata",
+  "sub": "Ministério Avivah",
+  "aliases": [
+   "Maranata"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "maravilhosa-graca-this-is-amazing-grace",
+  "title": "Maravilhosa Graça",
+  "sub": "This is Amazing Grace",
+  "aliases": [
+   "Maravilhosa Graça"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "maravilhosa-graca-projeto-sola",
+  "title": "Maravilhosa Graça",
+  "sub": "Projeto Sola",
+  "aliases": [
+   "Projeto Sola - Maravilhosa Graça"
+  ],
+  "fixed": true
+ },
+ {
+  "id": "me-derramar",
+  "title": "Me Derramar",
+  "sub": "",
+  "aliases": [
+   "Me Derramar.docx"
+  ],
+  "fixed": true
+ },
+ {
+  "id": "meu-coracao-e-teu",
+  "title": "Meu Coração É Teu",
+  "sub": "",
+  "aliases": [
+   "Meu Coração É Teu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "muitos-virao-te-louvar",
+  "title": "Muitos Virão Te Louvar",
+  "sub": "",
+  "aliases": [
+   "Muitos Virão te louvar"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "nada-alem-do-sangue",
+  "title": "Nada Além do Sangue",
+  "sub": "",
+  "aliases": [
+   "Nada Além do Sangue"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "nao-posso-ver-deus",
+  "title": "Não Posso Ver Deus",
+  "sub": "",
+  "aliases": [
+   "Não Posso Ver Deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "nome-sobre-todo-nome",
+  "title": "Nome Sobre Todo Nome",
+  "sub": "",
+  "aliases": [
+   "Nome Sobre Todo Nome"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "o-amor-de-deus-paulo-cesar-baruk",
+  "title": "O Amor de Deus",
+  "sub": "Paulo César Baruk",
+  "aliases": [
+   "O Amor de Deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "o-bondoso-amigo",
+  "title": "O Bondoso Amigo",
+  "sub": "",
+  "aliases": [
+   "O Bondoso Amigo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "o-maior-mandamento",
+  "title": "O Maior Mandamento",
+  "sub": "",
+  "aliases": [
+   "O Maior Mandamento"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "o-meu-querer",
+  "title": "O Meu Querer",
+  "sub": "",
+  "aliases": [
+   "O Meu Querer"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "o-que-e-um-sacramento",
+  "title": "O Que É um Sacramento?",
+  "sub": "",
+  "aliases": [
+   "O Que É Um Sacramento"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "oferta-de-amor",
+  "title": "Oferta de Amor",
+  "sub": "",
+  "aliases": [
+   "Oferta de Amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "os-dez-mandamentos",
+  "title": "Os Dez Mandamentos",
+  "sub": "",
+  "aliases": [
+   "Os Dez Mandamentos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "os-guerreiros-se-preparam",
+  "title": "Os Guerreiros Se Preparam",
+  "sub": "",
+  "aliases": [
+   "Os Guerreiros Se Preparam"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "ousado-amor-isaias-saad",
+  "title": "Ousado Amor",
+  "sub": "Isaías Saad",
+  "aliases": [
+   "Isaías Saad - Ousado Amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "poder-pra-salvar",
+  "title": "Poder pra Salvar",
+  "sub": "",
+  "aliases": [
+   "Poder pra Salvar"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "poderoso-deus",
+  "title": "Poderoso Deus",
+  "sub": "",
+  "aliases": [
+   "Poderoso Deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "por-dentro-fora-alto-embaixo-3-palavrinhas",
+  "title": "Por Dentro, Fora, Alto, Embaixo",
+  "sub": "3 Palavrinhas",
+  "aliases": [
+   "Por Dentro, Fora, Alto, Embaixo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "porque-ele-vive",
+  "title": "Porque Ele Vive",
+  "sub": "",
+  "aliases": [
+   "Porque Ele Vive"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "preciso-de-ti",
+  "title": "Preciso de Ti",
+  "sub": "",
+  "aliases": [
+   "Preciso de Ti"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "quebrantado",
+  "title": "Quebrantado",
+  "sub": "",
+  "aliases": [
+   "Quebrantado.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "quebrantado-vineyard",
+  "title": "Quebrantado",
+  "sub": "Vineyard",
+  "aliases": [
+   "Vineyard - Quebrantado"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "recebe-a-honra",
+  "title": "Recebe a Honra",
+  "sub": "",
+  "aliases": [
+   "Recebe a Honra"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "rei-das-nacoes",
+  "title": "Rei das Nações",
+  "sub": "",
+  "aliases": [
+   "Rei Das Nações"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "santo-pra-sempre",
+  "title": "Santo pra Sempre",
+  "sub": "",
+  "aliases": [
+   "Santo Pra Sempre"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "seguranca-e-alegria",
+  "title": "Segurança e Alegria",
+  "sub": "",
+  "aliases": [
+   "Segurança e Alegria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "sola-gratia",
+  "title": "Sola Gratia",
+  "sub": "",
+  "aliases": [
+   "Sola Gratia.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "te-agradeco-purples",
+  "title": "Te Agradeço",
+  "sub": "Purples",
+  "aliases": [
+   "Purples - Te Agradeço"
+  ],
+  "fixed": true
+ },
+ {
+  "id": "te-agradeco-diante-do-trono",
+  "title": "Te Agradeço",
+  "sub": "Diante do Trono",
+  "aliases": [
+   "Diante do Trono - Te Agradeço"
+  ],
+  "fixed": true
+ },
+ {
+  "id": "te-amo-o-deus",
+  "title": "Te Amo, Ó Deus",
+  "sub": "",
+  "aliases": [
+   "Te Amo Óh Deus"
+  ],
+  "fixed": true
+ },
+ {
+  "id": "tetelestai",
+  "title": "Tetelestai",
+  "sub": "",
+  "aliases": [
+   "Tetelestai"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "teus-altares",
+  "title": "Teus Altares",
+  "sub": "",
+  "aliases": [
+   "Teus Altares.docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "tu-es-fiel",
+  "title": "Tu És Fiel",
+  "sub": "",
+  "aliases": [
+   "TU ES FIEL (ton G).docx"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "tu-es-santo",
+  "title": "Tu és Santo",
+  "sub": "",
+  "aliases": [
+   "Tu és Santo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "tu-es-soberano",
+  "title": "Tu És Soberano",
+  "sub": "",
+  "aliases": [
+   "Tu És Soberano"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "tua-obra-em-nos",
+  "title": "Tua Obra em Nós",
+  "sub": "",
+  "aliases": [
+   "Tua Obra em Nós"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "tudo-entregarei",
+  "title": "Tudo Entregarei",
+  "sub": "",
+  "aliases": [
+   "Tudo Entregarei"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "vem-de-ti-senhor",
+  "title": "Vem de Ti Senhor",
+  "sub": "",
+  "aliases": [
+   "Vem de Ti Senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "vem-esta-e-a-hora-vineyard",
+  "title": "Vem, Esta É a Hora",
+  "sub": "Vineyard",
+  "aliases": [
+   "Vem, Esta é a Hora"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "vencedores",
+  "title": "Vencedores",
+  "sub": "",
+  "aliases": [
+   "Vencedores"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "vim-para-adorar-te",
+  "title": "Vim Para Adorar-Te",
+  "sub": "",
+  "aliases": [
+   "Vim Para Adorar-Te"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "vinho-e-pao",
+  "title": "Vinho e Pão",
+  "sub": "",
+  "aliases": [
+   "Vinho e Pão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-1-doxologia",
+  "title": "HNC 1 – Doxologia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 1",
+   "hino 1",
+   "doxologia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-2-reverencia",
+  "title": "HNC 2 – Reverência",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 2",
+   "hino 2",
+   "reverência"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-4-culto-a-trindade",
+  "title": "HNC 4 – Culto à Trindade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 4",
+   "hino 4",
+   "culto à trindade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-5-trindade-adorada",
+  "title": "HNC 5 – Trindade Adorada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 5",
+   "hino 5",
+   "trindade adorada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-6-doxologia",
+  "title": "HNC 6 – Doxologia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 6",
+   "hino 6",
+   "doxologia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-7-gloria-a-trindade",
+  "title": "HNC 7 – Glória Á Trindade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 7",
+   "hino 7",
+   "glória á trindade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-8-adoracao-a-trindade",
+  "title": "HNC 8 – Adoração à Trindade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 8",
+   "hino 8",
+   "adoração à trindade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-9-aleluia-ao-deus-triuno",
+  "title": "HNC 9 – Aleluia ao Deus Triúno",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 9",
+   "hino 9",
+   "aleluia ao deus triúno"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-10-a-criacao-e-seu-criador",
+  "title": "HNC 10 – A Criação e Seu Criador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 10",
+   "hino 10",
+   "a criação e seu criador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-12-gloria-a-deus",
+  "title": "HNC 12 – Glória a Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 12",
+   "hino 12",
+   "glória a deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-13-contemplacao",
+  "title": "HNC 13 – Contemplação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 13",
+   "hino 13",
+   "contemplação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-14-louvor",
+  "title": "HNC 14 – Louvor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 14",
+   "hino 14",
+   "louvor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-15-doxologia",
+  "title": "HNC 15 – Doxologia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 15",
+   "hino 15",
+   "doxologia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-16-louvor-a-deus",
+  "title": "HNC 16 – Louvor a Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 16",
+   "hino 16",
+   "louvor a deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-17-deus-seja-louvado",
+  "title": "HNC 17 – Deus Seja Louvado",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 17",
+   "hino 17",
+   "deus seja louvado"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-18-deus-dos-antigos",
+  "title": "HNC 18 – Deus dos Antigos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 18",
+   "hino 18",
+   "deus dos antigos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-20-glorificacao-a-trindade",
+  "title": "HNC 20 – Glorificação à Trindade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 20",
+   "hino 20",
+   "glorificação à trindade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-21-deus-de-abrao",
+  "title": "HNC 21 – Deus de Abrão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 21",
+   "hino 21",
+   "deus de abrão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-22-os-ceus-proclamam",
+  "title": "HNC 22 – Os Céus Proclamam",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 22",
+   "hino 22",
+   "os céus proclamam"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-23-adoracao-ao-criador",
+  "title": "HNC 23 – Adoração ao Criador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 23",
+   "hino 23",
+   "adoração ao criador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-24-convite-ao-louvor",
+  "title": "HNC 24 – Convite ao Louvor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 24",
+   "hino 24",
+   "convite ao louvor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-25-o-criador-de-tudo",
+  "title": "HNC 25 – O Criador de Tudo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 25",
+   "hino 25",
+   "o criador de tudo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-26-ao-deus-grandioso",
+  "title": "HNC 26 – Ao Deus Grandioso",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 26",
+   "hino 26",
+   "ao deus grandioso"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-27-um-hino-ao-senhor",
+  "title": "HNC 27 – Um Hino ao Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 27",
+   "hino 27",
+   "um hino ao senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-28-coroacao",
+  "title": "HNC 28 – Coroação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 28",
+   "hino 28",
+   "coroação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-29-louvor",
+  "title": "HNC 29 – Louvor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 29",
+   "hino 29",
+   "louvor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-30-providencia-de-deus",
+  "title": "HNC 30 – Providência de Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 30",
+   "hino 30",
+   "providência de deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-31-providencia-de-deus",
+  "title": "HNC 31 – Providência de Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 31",
+   "hino 31",
+   "providência de deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-32-o-deus-fiel",
+  "title": "HNC 32 – O Deus Fiel",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 32",
+   "hino 32",
+   "o deus fiel"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-33-maravilhas-divinas",
+  "title": "HNC 33 – Maravilhas Divinas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 33",
+   "hino 33",
+   "maravilhas divinas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-34-convite-ao-louvor",
+  "title": "HNC 34 – Convite ao Louvor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 34",
+   "hino 34",
+   "convite ao louvor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-35-adoracao-e-suplica",
+  "title": "HNC 35 – Adoração e Súplica",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 35",
+   "hino 35",
+   "adoração e súplica"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-36-exaltacao",
+  "title": "HNC 36 – Exaltação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 36",
+   "hino 36",
+   "exaltação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-37-o-santo-nome",
+  "title": "HNC 37 – O Santo Nome",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 37",
+   "hino 37",
+   "o santo nome"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-38-louvores-sem-fim",
+  "title": "HNC 38 – Louvores sem Fim",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 38",
+   "hino 38",
+   "louvores sem fim"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-39-exaltacao-e-louvor",
+  "title": "HNC 39 – Exaltação e Louvor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 39",
+   "hino 39",
+   "exaltação e louvor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-40-cantico-ao-salvador",
+  "title": "HNC 40 – Cântico ao Salvador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 40",
+   "hino 40",
+   "cântico ao salvador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-42-o-grande-amor-de-deus",
+  "title": "HNC 42 – O Grande Amor de Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 42",
+   "hino 42",
+   "o grande amor de deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-43-o-deus-de-amor",
+  "title": "HNC 43 – O Deus de Amor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 43",
+   "hino 43",
+   "o deus de amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-44-louvores-ao-senhor",
+  "title": "HNC 44 – Louvores ao Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 44",
+   "hino 44",
+   "louvores ao senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-45-grande-redencao",
+  "title": "HNC 45 – Grande Redenção",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 45",
+   "hino 45",
+   "grande redenção"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-46-altos-louvores",
+  "title": "HNC 46 – Altos Louvores",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 46",
+   "hino 46",
+   "altos louvores"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-47-louvor-e-gloria",
+  "title": "HNC 47 – Louvor e Glória",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 47",
+   "hino 47",
+   "louvor e glória"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-48-amor-e-gratidao",
+  "title": "HNC 48 – Amor e Gratidão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 48",
+   "hino 48",
+   "amor e gratidão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-49-sempre-vencendo",
+  "title": "HNC 49 – Sempre Vencendo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 49",
+   "hino 49",
+   "sempre vencendo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-50-sangue-precioso",
+  "title": "HNC 50 – Sangue Precioso",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 50",
+   "hino 50",
+   "sangue precioso"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-51-cristo-coroado",
+  "title": "HNC 51 – Cristo Coroado",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 51",
+   "hino 51",
+   "cristo coroado"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-52-gloria-e-coroacao",
+  "title": "HNC 52 – Glória e Coroação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 52",
+   "hino 52",
+   "glória e coroação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-53-honra-poder-majestade",
+  "title": "HNC 53 – Honra, Poder, Majestade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 53",
+   "hino 53",
+   "honra, poder, majestade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-54-a-chegada-do-messias",
+  "title": "HNC 54 – A Chegada do Messias",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 54",
+   "hino 54",
+   "a chegada do messias"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-55-alegria-e-gratidao",
+  "title": "HNC 55 – Alegria e Gratidão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 55",
+   "hino 55",
+   "alegria e gratidão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-56-acoes-de-graca-e-suplica",
+  "title": "HNC 56 – Ações de Graça e Súplica",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 56",
+   "hino 56",
+   "ações de graça e súplica"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-57-fonte-de-todo-bem",
+  "title": "HNC 57 – Fonte de Todo Bem",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 57",
+   "hino 57",
+   "fonte de todo bem"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-58-ofertas",
+  "title": "HNC 58 – Ofertas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 58",
+   "hino 58",
+   "ofertas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-59-gratidao",
+  "title": "HNC 59 – Gratidão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 59",
+   "hino 59",
+   "gratidão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-62-hino-de-gratidao",
+  "title": "HNC 62 – Hino de Gratidão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 62",
+   "hino 62",
+   "hino de gratidão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-63-as-muitas-bencaos",
+  "title": "HNC 63 – As Muitas Bênçãos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 63",
+   "hino 63",
+   "as muitas bênçãos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-64-grata-memoria",
+  "title": "HNC 64 – Grata Memória",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 64",
+   "hino 64",
+   "grata memória"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-65-louvor",
+  "title": "HNC 65 – Louvor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 65",
+   "hino 65",
+   "louvor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-66-coracao-quebrantado",
+  "title": "HNC 66 – Coração Quebrantado",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 66",
+   "hino 66",
+   "coração quebrantado"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-68-necessidade",
+  "title": "HNC 68 – Necessidade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 68",
+   "hino 68",
+   "necessidade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-69-suplica",
+  "title": "HNC 69 – Súplica",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 69",
+   "hino 69",
+   "súplica"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-70-descanso-em-jesus",
+  "title": "HNC 70 – Descanso em Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 70",
+   "hino 70",
+   "descanso em jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-72-purificacao",
+  "title": "HNC 72 – Purificação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 72",
+   "hino 72",
+   "purificação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-73-compaixao",
+  "title": "HNC 73 – Compaixão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 73",
+   "hino 73",
+   "compaixão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-74-sinceridade",
+  "title": "HNC 74 – Sinceridade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 74",
+   "hino 74",
+   "sinceridade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-75-arrependimento-e-suplica",
+  "title": "HNC 75 – Arrependimento e Súplica",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 75",
+   "hino 75",
+   "arrependimento e súplica"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-76-compaixao",
+  "title": "HNC 76 – Compaixão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 76",
+   "hino 76",
+   "compaixão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-77-divino-perdao",
+  "title": "HNC 77 – Divino Perdão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 77",
+   "hino 77",
+   "divino perdão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-78-perfeita-expiacao",
+  "title": "HNC 78 – Perfeita Expiação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 78",
+   "hino 78",
+   "perfeita expiação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-79-gloria-ao-salvador",
+  "title": "HNC 79 – Glória ao Salvador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 79",
+   "hino 79",
+   "glória ao salvador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-80-o-amor-de-jesus",
+  "title": "HNC 80 – O Amor de Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 80",
+   "hino 80",
+   "o amor de jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-81-suplica-ao-espirito-santo",
+  "title": "HNC 81 – Súplica ao Espírito Santo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 81",
+   "hino 81",
+   "súplica ao espírito santo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-82-divino-preceptor",
+  "title": "HNC 82 – Divino Preceptor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 82",
+   "hino 82",
+   "divino preceptor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-83-divino-instruidor",
+  "title": "HNC 83 – Divino Instruidor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 83",
+   "hino 83",
+   "divino instruidor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-84-santo-espirito",
+  "title": "HNC 84 – Santo Espírito",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 84",
+   "hino 84",
+   "santo espírito"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-85-espirito-consolador",
+  "title": "HNC 85 – Espírito Consolador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 85",
+   "hino 85",
+   "espírito consolador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-86-espirito-do-trino-deus",
+  "title": "HNC 86 – Espírito do Trino Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 86",
+   "hino 86",
+   "espírito do trino deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-87-alegria-perene",
+  "title": "HNC 87 – Alegria Perene",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 87",
+   "hino 87",
+   "alegria perene"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-88-amor-perene",
+  "title": "HNC 88 – Amor Perene",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 88",
+   "hino 88",
+   "amor perene"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-89-amor-sacrificial",
+  "title": "HNC 89 – Amor Sacrificial",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 89",
+   "hino 89",
+   "amor sacrificial"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-90-amor-insondavel",
+  "title": "HNC 90 – Amor Insondável",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 90",
+   "hino 90",
+   "amor insondável"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-91-a-fe-dos-antigos",
+  "title": "HNC 91 – A Fé dos Antigos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 91",
+   "hino 91",
+   "a fé dos antigos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-92-a-fe-contemplada",
+  "title": "HNC 92 – A Fé Contemplada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 92",
+   "hino 92",
+   "a fé contemplada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-94-a-porta-da-salvacao",
+  "title": "HNC 94 – A Porta da Salvação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 94",
+   "hino 94",
+   "a porta da salvação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-95-somente-cristo",
+  "title": "HNC 95 – Somente Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 95",
+   "hino 95",
+   "somente cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-96-redencao-suprema",
+  "title": "HNC 96 – Redenção Suprema",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 96",
+   "hino 96",
+   "redenção suprema"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-97-suplica-do-redimido",
+  "title": "HNC 97 – Súplica do Redimido",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 97",
+   "hino 97",
+   "súplica do redimido"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-98-nao-ha-condenacao",
+  "title": "HNC 98 – Não Há Condenação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 98",
+   "hino 98",
+   "não há condenação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-99-louvor-ao-redentor",
+  "title": "HNC 99 – Louvor ao Redentor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 99",
+   "hino 99",
+   "louvor ao redentor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-100-louvores-a-cristo",
+  "title": "HNC 100 – Louvores a Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 100",
+   "hino 100",
+   "louvores a cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-101-a-voz-da-salvacao",
+  "title": "HNC 101 – A Voz da Salvação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 101",
+   "hino 101",
+   "a voz da salvação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-102-o-ceu-com-cristo",
+  "title": "HNC 102 – O Céu com Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 102",
+   "hino 102",
+   "o céu com cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-103-salvacao-em-cristo",
+  "title": "HNC 103 – Salvação em Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 103",
+   "hino 103",
+   "salvação em cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-104-linda-melodia",
+  "title": "HNC 104 – Linda Melodia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 104",
+   "hino 104",
+   "linda melodia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-105-a-certeza-do-crente",
+  "title": "HNC 105 – A Certeza do Crente",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 105",
+   "hino 105",
+   "a certeza do crente"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-106-fonte-carmesim",
+  "title": "HNC 106 – Fonte Carmesim",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 106",
+   "hino 106",
+   "fonte carmesim"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-107-ao-pe-da-cruz",
+  "title": "HNC 107 – Ao Pé da Cruz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 107",
+   "hino 107",
+   "ao pé da cruz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-108-aflicao-e-paz",
+  "title": "HNC 108 – Aflição e Paz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 108",
+   "hino 108",
+   "aflição e paz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-109-o-bom-pastor",
+  "title": "HNC 109 – O Bom Pastor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 109",
+   "hino 109",
+   "o bom pastor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-110-a-vida-com-jesus",
+  "title": "HNC 110 – A Vida com Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 110",
+   "hino 110",
+   "a vida com jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-110a-crer-e-observar",
+  "title": "HNC 110-A – Crer e Observar",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 110-A",
+   "hino 110-A",
+   "crer e observar"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-111-comunhao-divina",
+  "title": "HNC 111 – Comunhão Divina",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 111",
+   "hino 111",
+   "comunhão divina"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-112-rica-promessa",
+  "title": "HNC 112 – Rica Promessa",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 112",
+   "hino 112",
+   "rica promessa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-113-achei-um-bom-amigo",
+  "title": "HNC 113 – Achei um Bom Amigo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 113",
+   "hino 113",
+   "achei um bom amigo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-114-brilho-celeste",
+  "title": "HNC 114 – Brilho Celeste",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 114",
+   "hino 114",
+   "brilho celeste"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-115-unido-com-cristo",
+  "title": "HNC 115 – Unido com Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 115",
+   "hino 115",
+   "unido com cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-116-uniao-com-deus",
+  "title": "HNC 116 – União com Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 116",
+   "hino 116",
+   "união com deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-117-pastor-divino",
+  "title": "HNC 117 – Pastor Divino",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 117",
+   "hino 117",
+   "pastor divino"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-118-esperando-em-deus",
+  "title": "HNC 118 – Esperando em Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 118",
+   "hino 118",
+   "esperando em deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-119-suplica-pelo-culto",
+  "title": "HNC 119 – Súplica pelo Culto",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 119",
+   "hino 119",
+   "súplica pelo culto"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-120-dependencia",
+  "title": "HNC 120 – Dependência",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 120",
+   "hino 120",
+   "dependência"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-121-perfeicao",
+  "title": "HNC 121 – Perfeição",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 121",
+   "hino 121",
+   "perfeição"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-122-necessitado",
+  "title": "HNC 122 – Necessitado",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 122",
+   "hino 122",
+   "necessitado"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-123-grande-amor",
+  "title": "HNC 123 – Grande Amor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 123",
+   "hino 123",
+   "grande amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-124-benigna-luz",
+  "title": "HNC 124 – Benigna Luz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 124",
+   "hino 124",
+   "benigna luz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-125-sempre-veraz",
+  "title": "HNC 125 – Sempre Veraz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 125",
+   "hino 125",
+   "sempre veraz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-126-dependencia",
+  "title": "HNC 126 – Dependência",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 126",
+   "hino 126",
+   "dependência"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-127-hora-bendita",
+  "title": "HNC 127 – Hora Bendita",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 127",
+   "hino 127",
+   "hora bendita"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-128-comunhao-preciosa",
+  "title": "HNC 128 – Comunhão Preciosa",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 128",
+   "hino 128",
+   "comunhão preciosa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-129-vigilancia-e-oracao",
+  "title": "HNC 129 – Vigilância e Oração",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 129",
+   "hino 129",
+   "vigilância e oração"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-130-oracao-ao-senhor",
+  "title": "HNC 130 – Oração ao Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 130",
+   "hino 130",
+   "oração ao senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-131-vida-santificada",
+  "title": "HNC 131 – Vida Santificada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 131",
+   "hino 131",
+   "vida santificada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-132-vivificacao",
+  "title": "HNC 132 – Vivificação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 132",
+   "hino 132",
+   "vivificação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-134-riquezas-do-ceu",
+  "title": "HNC 134 – Riquezas do Céu",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 134",
+   "hino 134",
+   "riquezas do céu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-135-mais-de-cristo",
+  "title": "HNC 135 – Mais de Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 135",
+   "hino 135",
+   "mais de cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-136-rocha-eterna",
+  "title": "HNC 136 – Rocha Eterna",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 136",
+   "hino 136",
+   "rocha eterna"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-137-abrigo-no-temporal",
+  "title": "HNC 137 – Abrigo no Temporal",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 137",
+   "hino 137",
+   "abrigo no temporal"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-138-refugio",
+  "title": "HNC 138 – Refúgio",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 138",
+   "hino 138",
+   "refúgio"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-139-o-socorro-do-crente",
+  "title": "HNC 139 – O Socorro do Crente",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 139",
+   "hino 139",
+   "o socorro do crente"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-140-jornada-do-crente",
+  "title": "HNC 140 – Jornada do Crente",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 140",
+   "hino 140",
+   "jornada do crente"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-141-guia-divino",
+  "title": "HNC 141 – Guia Divino",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 141",
+   "hino 141",
+   "guia divino"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-142-o-fiel-pastor",
+  "title": "HNC 142 – O Fiel Pastor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 142",
+   "hino 142",
+   "o fiel pastor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-143-salmo-23",
+  "title": "HNC 143 – Salmo 23",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 143",
+   "hino 143",
+   "salmo 23"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-144-seguranca-e-alegria",
+  "title": "HNC 144 – Segurança e Alegria",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 144",
+   "hino 144",
+   "segurança e alegria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-145-refugio-verdadeiro",
+  "title": "HNC 145 – Refúgio Verdadeiro",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 145",
+   "hino 145",
+   "refúgio verdadeiro"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-146-seguranca-do-crente",
+  "title": "HNC 146 – Segurança do Crente",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 146",
+   "hino 146",
+   "segurança do crente"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-147-vencendo-vem-jesus",
+  "title": "HNC 147 – Vencendo Vem Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 147",
+   "hino 147",
+   "vencendo vem jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-148-oracao-noturna",
+  "title": "HNC 148 – Oração Noturna",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 148",
+   "hino 148",
+   "oração noturna"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-149-verdadeira-redencao",
+  "title": "HNC 149 – Verdadeira Redenção",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 149",
+   "hino 149",
+   "verdadeira redenção"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-150-salvacao-perfeita",
+  "title": "HNC 150 – Salvação Perfeita",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 150",
+   "hino 150",
+   "salvação perfeita"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-151-o-bom-pastor",
+  "title": "HNC 151 – O Bom Pastor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 151",
+   "hino 151",
+   "o bom pastor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-152-onisciencia-divina",
+  "title": "HNC 152 – Onisciência Divina",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 152",
+   "hino 152",
+   "onisciência divina"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-153-amparo-divino",
+  "title": "HNC 153 – Amparo Divino",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 153",
+   "hino 153",
+   "amparo divino"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-154-seguranca-e-paz",
+  "title": "HNC 154 – Segurança e Paz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 154",
+   "hino 154",
+   "segurança e paz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-155-castelo-forte",
+  "title": "HNC 155 – Castelo Forte",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 155",
+   "hino 155",
+   "castelo forte"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-156-confianca-em-deus",
+  "title": "HNC 156 – Confiança em Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 156",
+   "hino 156",
+   "confiança em deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-157-seguranca-em-cristo",
+  "title": "HNC 157 – Segurança em Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 157",
+   "hino 157",
+   "segurança em cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-158-conforto-e-luz",
+  "title": "HNC 158 – Conforto e Luz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 158",
+   "hino 158",
+   "conforto e luz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-159-bondoso-amigo",
+  "title": "HNC 159 – Bondoso Amigo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 159",
+   "hino 159",
+   "bondoso amigo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-160-cristo-e-tudo",
+  "title": "HNC 160 – Cristo É Tudo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 160",
+   "hino 160",
+   "cristo é tudo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-161-o-melhor-amigo",
+  "title": "HNC 161 – O Melhor Amigo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 161",
+   "hino 161",
+   "o melhor amigo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-162-a-voz-de-deus",
+  "title": "HNC 162 – A Voz de Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 162",
+   "hino 162",
+   "a voz de deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-163-direcao-divina",
+  "title": "HNC 163 – Direção Divina",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 163",
+   "hino 163",
+   "direção divina"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-164-nome-precioso",
+  "title": "HNC 164 – Nome Precioso",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 164",
+   "hino 164",
+   "nome precioso"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-165-cuidado-divino",
+  "title": "HNC 165 – Cuidado Divino",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 165",
+   "hino 165",
+   "cuidado divino"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-166-luz-e-vida",
+  "title": "HNC 166 – Luz e Vida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 166",
+   "hino 166",
+   "luz e vida"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-167-cristo-esperanca-nossa",
+  "title": "HNC 167 – Cristo, Esperança Nossa",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 167",
+   "hino 167",
+   "cristo, esperança nossa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-168-jesus-amado",
+  "title": "HNC 168 – Jesus Amado",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 168",
+   "hino 168",
+   "jesus amado"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-169-grata-confianca",
+  "title": "HNC 169 – Grata Confiança",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 169",
+   "hino 169",
+   "grata confiança"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-170-redentor-onipotente",
+  "title": "HNC 170 – Redentor Onipotente",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 170",
+   "hino 170",
+   "redentor onipotente"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-171-deus-provera",
+  "title": "HNC 171 – Deus Proverá",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 171",
+   "hino 171",
+   "deus proverá"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-172-chuvas-de-bencaos",
+  "title": "HNC 172 – Chuvas de Bênçãos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 172",
+   "hino 172",
+   "chuvas de bênçãos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-173-oracao-vespertina",
+  "title": "HNC 173 – Oração Vespertina",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 173",
+   "hino 173",
+   "oração vespertina"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-174-poderoso-salvador",
+  "title": "HNC 174 – Poderoso Salvador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 174",
+   "hino 174",
+   "poderoso salvador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-175-o-servo-do-senhor",
+  "title": "HNC 175 – O Servo do Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 175",
+   "hino 175",
+   "o servo do senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-176-fidelidade-do-cristao",
+  "title": "HNC 176 – Fidelidade do Cristão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 176",
+   "hino 176",
+   "fidelidade do cristão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-178-a-excelencia-do-amor",
+  "title": "HNC 178 – A Excelência do Amor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 178",
+   "hino 178",
+   "a excelência do amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-179-saudacao",
+  "title": "HNC 179 – Saudação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 179",
+   "hino 179",
+   "saudação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-180-amor-fraternal",
+  "title": "HNC 180 – Amor Fraternal",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 180",
+   "hino 180",
+   "amor fraternal"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-181-irmaos-em-jesus",
+  "title": "HNC 181 – Irmãos em Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 181",
+   "hino 181",
+   "irmãos em jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-182-uniao-fraterna",
+  "title": "HNC 182 – União Fraterna",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 182",
+   "hino 182",
+   "união fraterna"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-183-benditos-lacos",
+  "title": "HNC 183 – Benditos Laços",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 183",
+   "hino 183",
+   "benditos laços"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-184-face-a-face",
+  "title": "HNC 184 – Face a Face",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 184",
+   "hino 184",
+   "face a face"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-185-gloria-vindoura",
+  "title": "HNC 185 – Glória Vindoura",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 185",
+   "hino 185",
+   "glória vindoura"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-186-o-lar-do-ceu",
+  "title": "HNC 186 – O Lar do Céu",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 186",
+   "hino 186",
+   "o lar do céu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-187-cidade-celestial",
+  "title": "HNC 187 – Cidade Celestial",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 187",
+   "hino 187",
+   "cidade celestial"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-188-clara-luz",
+  "title": "HNC 188 – Clara Luz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 188",
+   "hino 188",
+   "clara luz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-189-jerusalem-celeste",
+  "title": "HNC 189 – Jerusalém Celeste",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 189",
+   "hino 189",
+   "jerusalém celeste"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-190-maior-que-a-dor",
+  "title": "HNC 190 – Maior que a Dor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 190",
+   "hino 190",
+   "maior que a dor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-191-rio-da-vida",
+  "title": "HNC 191 – Rio da Vida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 191",
+   "hino 191",
+   "rio da vida"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-192-no-ceu-com-jesus",
+  "title": "HNC 192 – No Céu com Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 192",
+   "hino 192",
+   "no céu com jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-193-aspiracao-do-ceu",
+  "title": "HNC 193 – Aspiração do Céu",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 193",
+   "hino 193",
+   "aspiração do céu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-194-morada-feliz",
+  "title": "HNC 194 – Morada Feliz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 194",
+   "hino 194",
+   "morada feliz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-195-dormindo-no-senhor",
+  "title": "HNC 195 – Dormindo no Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 195",
+   "hino 195",
+   "dormindo no senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-196-gozo-esplendores-venturas",
+  "title": "HNC 196 – Gozo, Esplendores, Venturas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 196",
+   "hino 196",
+   "gozo, esplendores, venturas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-197-o-salvador-espera",
+  "title": "HNC 197 – O Salvador Espera",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 197",
+   "hino 197",
+   "o salvador espera"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-198-salvacao-graciosa",
+  "title": "HNC 198 – Salvação Graciosa",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 198",
+   "hino 198",
+   "salvação graciosa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-199-cristo-salva",
+  "title": "HNC 199 – Cristo Salva",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 199",
+   "hino 199",
+   "cristo salva"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-200-palavra-abencoada",
+  "title": "HNC 200 – Palavra Abençoada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 200",
+   "hino 200",
+   "palavra abençoada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-201-manso-e-suave",
+  "title": "HNC 201 – Manso e Suave",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 201",
+   "hino 201",
+   "manso e suave"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-202-palavras-preciosas",
+  "title": "HNC 202 – Palavras Preciosas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 202",
+   "hino 202",
+   "palavras preciosas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-203-convite-para-a-salvacao",
+  "title": "HNC 203 – Convite para a Salvação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 203",
+   "hino 203",
+   "convite para a salvação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-204-cristo-a-porta",
+  "title": "HNC 204 – Cristo à Porta",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 204",
+   "hino 204",
+   "cristo à porta"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-205-o-amor-que-chama",
+  "title": "HNC 205 – O Amor que Chama",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 205",
+   "hino 205",
+   "o amor que chama"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-206-convite-de-jesus",
+  "title": "HNC 206 – Convite de Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 206",
+   "hino 206",
+   "convite de jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-207-convite-ao-pecador",
+  "title": "HNC 207 – Convite ao Pecador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 207",
+   "hino 207",
+   "convite ao pecador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-208-aproximacao",
+  "title": "HNC 208 – Aproximação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 208",
+   "hino 208",
+   "aproximação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-209-encorajamento",
+  "title": "HNC 209 – Encorajamento",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 209",
+   "hino 209",
+   "encorajamento"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-210-o-filho-perdido",
+  "title": "HNC 210 – O Filho Perdido",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 210",
+   "hino 210",
+   "o filho perdido"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-211-quase-induzido",
+  "title": "HNC 211 – Quase Induzido",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 211",
+   "hino 211",
+   "quase induzido"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-212-apelo",
+  "title": "HNC 212 – Apelo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 212",
+   "hino 212",
+   "apelo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-213-a-ultima-hora",
+  "title": "HNC 213 – A Última Hora",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 213",
+   "hino 213",
+   "a última hora"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-214-convite-e-aceitacao",
+  "title": "HNC 214 – Convite e Aceitação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 214",
+   "hino 214",
+   "convite e aceitação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-215-apelo",
+  "title": "HNC 215 – Apelo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 215",
+   "hino 215",
+   "apelo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-216-perdao",
+  "title": "HNC 216 – Perdão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 216",
+   "hino 216",
+   "perdão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-217-desprendimento",
+  "title": "HNC 217 – Desprendimento",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 217",
+   "hino 217",
+   "desprendimento"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-218-vontade-soberana",
+  "title": "HNC 218 – Vontade Soberana",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 218",
+   "hino 218",
+   "vontade soberana"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-219-dedicacao",
+  "title": "HNC 219 – Dedicação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 219",
+   "hino 219",
+   "dedicação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-220-plena-dedicacao",
+  "title": "HNC 220 – Plena Dedicação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 220",
+   "hino 220",
+   "plena dedicação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-222-mais-perto-da-cruz",
+  "title": "HNC 222 – Mais Perto da Cruz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 222",
+   "hino 222",
+   "mais perto da cruz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-223-oracao-do-arrependido",
+  "title": "HNC 223 – Oração do Arrependido",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 223",
+   "hino 223",
+   "oração do arrependido"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-225-dedicacao-pessoal",
+  "title": "HNC 225 – Dedicação Pessoal",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 225",
+   "hino 225",
+   "dedicação pessoal"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-226-a-historia-de-cristo",
+  "title": "HNC 226 – A História de Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 226",
+   "hino 226",
+   "a história de cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-227-a-velha-historia",
+  "title": "HNC 227 – A Velha História",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 227",
+   "hino 227",
+   "a velha história"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-228-de-deus-o-ungido",
+  "title": "HNC 228 – De Deus, o Ungido",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 228",
+   "hino 228",
+   "de deus, o ungido"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-229-boas-novas",
+  "title": "HNC 229 – Boas-novas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 229",
+   "hino 229",
+   "boas-novas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-230-adoracao",
+  "title": "HNC 230 – Adoração",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 230",
+   "hino 230",
+   "adoração"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-231-o-primeiro-natal",
+  "title": "HNC 231 – O Primeiro Natal",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 231",
+   "hino 231",
+   "o primeiro natal"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-232-pequena-vila-de-belem",
+  "title": "HNC 232 – Pequena Vila de Belém",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 232",
+   "hino 232",
+   "pequena vila de belém"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-233-os-pastores-no-campo",
+  "title": "HNC 233 – Os Pastores no Campo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 233",
+   "hino 233",
+   "os pastores no campo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-234-um-pequeno-a-repousar",
+  "title": "HNC 234 – Um Pequeno a Repousar",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 234",
+   "hino 234",
+   "um pequeno a repousar"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-235-o-anjo-da-paz",
+  "title": "HNC 235 – O Anjo da Paz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 235",
+   "hino 235",
+   "o anjo da paz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-236-em-linda-noite",
+  "title": "HNC 236 – Em Linda Noite",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 236",
+   "hino 236",
+   "em linda noite"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-237-jesus-nasceu",
+  "title": "HNC 237 – Jesus Nasceu",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 237",
+   "hino 237",
+   "jesus nasceu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-237a-linda-estrela",
+  "title": "HNC 237-A – Linda Estrela",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 237-A",
+   "hino 237-A",
+   "linda estrela"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-238-novas-de-amor",
+  "title": "HNC 238 – Novas de Amor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 238",
+   "hino 238",
+   "novas de amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-239-nasce-jesus",
+  "title": "HNC 239 – Nasce Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 239",
+   "hino 239",
+   "nasce jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-240-louvor-angelical",
+  "title": "HNC 240 – Louvor Angelical",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 240",
+   "hino 240",
+   "louvor angelical"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-241-o-nascimento-de-jesus",
+  "title": "HNC 241 – O Nascimento de Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 241",
+   "hino 241",
+   "o nascimento de jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-242-os-anjos-e-o-natal",
+  "title": "HNC 242 – Os Anjos e o Natal",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 242",
+   "hino 242",
+   "os anjos e o natal"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-243-noite-de-paz",
+  "title": "HNC 243 – Noite de Paz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 243",
+   "hino 243",
+   "noite de paz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-244-mensagem-aos-pastores",
+  "title": "HNC 244 – Mensagem aos Pastores",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 244",
+   "hino 244",
+   "mensagem aos pastores"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-245-homens-sabios-e-de-bem",
+  "title": "HNC 245 – Homens Sábios e de Bem",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 245",
+   "hino 245",
+   "homens sábios e de bem"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-246-jesus-o-messias",
+  "title": "HNC 246 – Jesus, o Messias",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 246",
+   "hino 246",
+   "jesus, o messias"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-247-estrela-cintilante",
+  "title": "HNC 247 – Estrela Cintilante",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 247",
+   "hino 247",
+   "estrela cintilante"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-248-no-humilde-presepio",
+  "title": "HNC 248 – No Humilde Presépio",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 248",
+   "hino 248",
+   "no humilde presépio"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-249-na-manjedoura",
+  "title": "HNC 249 – Na Manjedoura",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 249",
+   "hino 249",
+   "na manjedoura"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-250-a-voz-de-jesus",
+  "title": "HNC 250 – A Voz de Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 250",
+   "hino 250",
+   "a voz de jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-251-o-pao-da-vida",
+  "title": "HNC 251 – O Pão da Vida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 251",
+   "hino 251",
+   "o pão da vida"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-252-pao-celestial",
+  "title": "HNC 252 – Pão Celestial",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 252",
+   "hino 252",
+   "pão celestial"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-253-cristo-a-luz-do-mundo",
+  "title": "HNC 253 – Cristo, a Luz do Mundo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 253",
+   "hino 253",
+   "cristo, a luz do mundo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-254-sossegai",
+  "title": "HNC 254 – Sossegai",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 254",
+   "hino 254",
+   "sossegai"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-255-a-ovelha-perdida",
+  "title": "HNC 255 – A Ovelha Perdida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 255",
+   "hino 255",
+   "a ovelha perdida"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-256-gloria-singular",
+  "title": "HNC 256 – Glória Singular",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 256",
+   "hino 256",
+   "glória singular"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-257-hosana-ao-grande-rei",
+  "title": "HNC 257 – Hosana ao Grande Rei",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 257",
+   "hino 257",
+   "hosana ao grande rei"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-258-majestade",
+  "title": "HNC 258 – Majestade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 258",
+   "hino 258",
+   "majestade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-259-hosana-e-gloria",
+  "title": "HNC 259 – Hosana e Glória",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 259",
+   "hino 259",
+   "hosana e glória"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-260-amor-que-vence",
+  "title": "HNC 260 – Amor que Vence",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 260",
+   "hino 260",
+   "amor que vence"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-261-o-golgota",
+  "title": "HNC 261 – O Gólgota",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 261",
+   "hino 261",
+   "o gólgota"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-262-contemplacao-da-cruz",
+  "title": "HNC 262 – Contemplação da Cruz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 262",
+   "hino 262",
+   "contemplação da cruz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-263-junto-a-cruz-de-cristo",
+  "title": "HNC 263 – Junto à Cruz de Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 263",
+   "hino 263",
+   "junto à cruz de cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-264-fronte-ensanguentada",
+  "title": "HNC 264 – Fronte Ensangüentada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 264",
+   "hino 264",
+   "fronte ensangüentada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-265-cristo-redentor",
+  "title": "HNC 265 – Cristo Redentor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 265",
+   "hino 265",
+   "cristo redentor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-267-precioso-sangue",
+  "title": "HNC 267 – Precioso Sangue",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 267",
+   "hino 267",
+   "precioso sangue"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-268-redencao",
+  "title": "HNC 268 – Redenção",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 268",
+   "hino 268",
+   "redenção"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-269-pureza-no-sangue-de-cristo",
+  "title": "HNC 269 – Pureza no Sangue de Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 269",
+   "hino 269",
+   "pureza no sangue de cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-270-desafio",
+  "title": "HNC 270 – Desafio",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 270",
+   "hino 270",
+   "desafio"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-271-ressurreicao",
+  "title": "HNC 271 – Ressurreição",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 271",
+   "hino 271",
+   "ressurreição"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-272-aleluia-ao-cristo-redivivo",
+  "title": "HNC 272 – Aleluia ao Cristo Redivivo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 272",
+   "hino 272",
+   "aleluia ao cristo redivivo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-273-memorias-da-ressurreicao",
+  "title": "HNC 273 – Memórias da Ressurreição",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 273",
+   "hino 273",
+   "memórias da ressurreição"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-274-morto-e-ressurreto",
+  "title": "HNC 274 – Morto e Ressurreto",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 274",
+   "hino 274",
+   "morto e ressurreto"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-275-cristo-venceu",
+  "title": "HNC 275 – Cristo Venceu",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 275",
+   "hino 275",
+   "cristo venceu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-276-amoravel-convite",
+  "title": "HNC 276 – Amorável Convite",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 276",
+   "hino 276",
+   "amorável convite"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-277-cristo-vive-ressurgiu",
+  "title": "HNC 277 – Cristo Vive ! Ressurgiu!",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 277",
+   "hino 277",
+   "cristo vive ! ressurgiu!"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-278-a-vitoria-de-jesus",
+  "title": "HNC 278 – A Vitória de Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 278",
+   "hino 278",
+   "a vitória de jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-279-o-dia-triunfal-raiou",
+  "title": "HNC 279 – O Dia Triunfal Raiou",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 279",
+   "hino 279",
+   "o dia triunfal raiou"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-280-ascensao",
+  "title": "HNC 280 – Ascensão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 280",
+   "hino 280",
+   "ascensão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-281-jesus-triunfante",
+  "title": "HNC 281 – Jesus Triunfante",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 281",
+   "hino 281",
+   "jesus triunfante"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-281a-fronte-ensanguentada",
+  "title": "HNC 281-A – Fronte Ensangüentada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 281-A",
+   "hino 281-A",
+   "fronte ensangüentada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-282-a-grande-comissao",
+  "title": "HNC 282 – A Grande Comissão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 282",
+   "hino 282",
+   "a grande comissão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-283-desafio",
+  "title": "HNC 283 – Desafio",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 283",
+   "hino 283",
+   "desafio"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-284-obediencia",
+  "title": "HNC 284 – Obediência",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 284",
+   "hino 284",
+   "obediência"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-285-a-salvacao-do-brasil",
+  "title": "HNC 285 – A Salvação do Brasil",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 285",
+   "hino 285",
+   "a salvação do brasil"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-286-colheita-bendita",
+  "title": "HNC 286 – Colheita Bendita",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 286",
+   "hino 286",
+   "colheita bendita"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-287-igreja-alerta",
+  "title": "HNC 287 – Igreja, Alerta!",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 287",
+   "hino 287",
+   "igreja, alerta!"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-288-a-mensagem-real",
+  "title": "HNC 288 – A Mensagem Real",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 288",
+   "hino 288",
+   "a mensagem real"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-289-quem-ira",
+  "title": "HNC 289 – Quem Irá?",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 289",
+   "hino 289",
+   "quem irá?"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-290-jesus-ja-vem",
+  "title": "HNC 290 – Jesus Já Vem",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 290",
+   "hino 290",
+   "jesus já vem"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-291-triunfante-vem",
+  "title": "HNC 291 – Triunfante Vem",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 291",
+   "hino 291",
+   "triunfante vem"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-292-a-vinda-do-senhor",
+  "title": "HNC 292 – A Vinda do Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 292",
+   "hino 292",
+   "a vinda do senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-293-o-dia-glorioso",
+  "title": "HNC 293 – O Dia Glorioso",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 293",
+   "hino 293",
+   "o dia glorioso"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-294-o-senhor-voltara",
+  "title": "HNC 294 – O Senhor Voltará",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 294",
+   "hino 294",
+   "o senhor voltará"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-295-a-volta-de-jesus",
+  "title": "HNC 295 – A Volta de Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 295",
+   "hino 295",
+   "a volta de jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-296-cristo-nao-tarda",
+  "title": "HNC 296 – Cristo Não Tarda",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 296",
+   "hino 296",
+   "cristo não tarda"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-297-a-chamada-final",
+  "title": "HNC 297 – A Chamada Final",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 297",
+   "hino 297",
+   "a chamada final"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-298-a-pedra-fundamental",
+  "title": "HNC 298 – A Pedra Fundamental",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 298",
+   "hino 298",
+   "a pedra fundamental"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-299-renovacao",
+  "title": "HNC 299 – Renovação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 299",
+   "hino 299",
+   "renovação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-300-igreja-militante",
+  "title": "HNC 300 – Igreja Militante",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 300",
+   "hino 300",
+   "igreja militante"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-301-o-unico-salvador",
+  "title": "HNC 301 – O Único Salvador",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 301",
+   "hino 301",
+   "o único salvador"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-302-povoam-as-cidades",
+  "title": "HNC 302 – Povoam as Cidades",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 302",
+   "hino 302",
+   "povoam as cidades"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-303-pendao-real",
+  "title": "HNC 303 – Pendão Real",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 303",
+   "hino 303",
+   "pendão real"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-304-a-voz-do-evangelho",
+  "title": "HNC 304 – A Voz do Evangelho",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 304",
+   "hino 304",
+   "a voz do evangelho"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-305-quem-quiser",
+  "title": "HNC 305 – Quem Quiser",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 305",
+   "hino 305",
+   "quem quiser"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-306-fidelidade-na-luta",
+  "title": "HNC 306 – Fidelidade na Luta",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 306",
+   "hino 306",
+   "fidelidade na luta"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-307-a-santa-peleja",
+  "title": "HNC 307 – A Santa Peleja",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 307",
+   "hino 307",
+   "a santa peleja"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-308-escuridao-e-luz",
+  "title": "HNC 308 – Escuridão e Luz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 308",
+   "hino 308",
+   "escuridão e luz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-309-proclamacao",
+  "title": "HNC 309 – Proclamação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 309",
+   "hino 309",
+   "proclamação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-310-quem-salva-e-so-jesus",
+  "title": "HNC 310 – Quem Salva É Só Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 310",
+   "hino 310",
+   "quem salva é só jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-311-avante-o-crentes",
+  "title": "HNC 311 – Avante, Ó Crentes",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 311",
+   "hino 311",
+   "avante, ó crentes"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-312-ha-trabalho-certo",
+  "title": "HNC 312 – Há Trabalho Certo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 312",
+   "hino 312",
+   "há trabalho certo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-313-prontidao",
+  "title": "HNC 313 – Prontidão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 313",
+   "hino 313",
+   "prontidão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-314-diligencia",
+  "title": "HNC 314 – Diligência",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 314",
+   "hino 314",
+   "diligência"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-315-servico-do-crente",
+  "title": "HNC 315 – Serviço do Crente",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 315",
+   "hino 315",
+   "serviço do crente"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-316-os-intentos-de-deus",
+  "title": "HNC 316 – Os Intentos de Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 316",
+   "hino 316",
+   "os intentos de deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-317-chamada",
+  "title": "HNC 317 – Chamada",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 317",
+   "hino 317",
+   "chamada"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-318-ceifeiros-do-senhor",
+  "title": "HNC 318 – Ceifeiros do Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 318",
+   "hino 318",
+   "ceifeiros do senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-319-obreiros-em-marcha",
+  "title": "HNC 319 – Obreiros em Marcha",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 319",
+   "hino 319",
+   "obreiros em marcha"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-320-brilha-no-viver",
+  "title": "HNC 320 – Brilha no Viver",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 320",
+   "hino 320",
+   "brilha no viver"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-321-maos-ao-trabalho",
+  "title": "HNC 321 – Mãos ao Trabalho",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 321",
+   "hino 321",
+   "mãos ao trabalho"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-322-heroinas-da-fe",
+  "title": "HNC 322 – Heroínas da Fé",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 322",
+   "hino 322",
+   "heroínas da fé"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-323-santa-peleja",
+  "title": "HNC 323 – Santa Peleja",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 323",
+   "hino 323",
+   "santa peleja"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-324-unidas-e-firmes",
+  "title": "HNC 324 – Unidas e Firmes",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 324",
+   "hino 324",
+   "unidas e firmes"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-325-aspiracao-feminina",
+  "title": "HNC 325 – Aspiração Feminina",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 325",
+   "hino 325",
+   "aspiração feminina"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-325a-jesus-cristo-e-o-senhor",
+  "title": "HNC 325-A – Jesus Cristo É o Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 325-A",
+   "hino 325-A",
+   "jesus cristo é o senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-326-homens-presbiterianos",
+  "title": "HNC 326 – Homens Presbiterianos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 326",
+   "hino 326",
+   "homens presbiterianos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-327-obreiros-cristaos",
+  "title": "HNC 327 – Obreiros Cristãos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 327",
+   "hino 327",
+   "obreiros cristãos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-328-deus-do-universo",
+  "title": "HNC 328 – Deus do Universo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 328",
+   "hino 328",
+   "deus do universo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-329-instalacao-de-pastor",
+  "title": "HNC 329 – Instalação de Pastor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 329",
+   "hino 329",
+   "instalação de pastor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-330-a-bencao-do-batismo",
+  "title": "HNC 330 – A Bênção do Batismo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 330",
+   "hino 330",
+   "a bênção do batismo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-331-oracao",
+  "title": "HNC 331 – Oração",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 331",
+   "hino 331",
+   "oração"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-332-batismo-infantil",
+  "title": "HNC 332 – Batismo Infantil",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 332",
+   "hino 332",
+   "batismo infantil"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-333-o-batismo",
+  "title": "HNC 333 – O Batismo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 333",
+   "hino 333",
+   "o batismo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-334-a-conversao",
+  "title": "HNC 334 – A Conversão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 334",
+   "hino 334",
+   "a conversão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-335-jubilo-no-ceu",
+  "title": "HNC 335 – Jubilo no Céu",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 335",
+   "hino 335",
+   "jubilo no céu"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-336-transformacao",
+  "title": "HNC 336 – Transformação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 336",
+   "hino 336",
+   "transformação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-337-profissao-de-fe",
+  "title": "HNC 337 – Profissão de Fé",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 337",
+   "hino 337",
+   "profissão de fé"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-338-dia-da-profissao-de-fe",
+  "title": "HNC 338 – Dia da Profissão de Fé",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 338",
+   "hino 338",
+   "dia da profissão de fé"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-339-dia-feliz",
+  "title": "HNC 339 – Dia Feliz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 339",
+   "hino 339",
+   "dia feliz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-340-santa-comunhao",
+  "title": "HNC 340 – Santa Comunhão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 340",
+   "hino 340",
+   "santa comunhão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-341-vera-pascoa",
+  "title": "HNC 341 – Vera Páscoa",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 341",
+   "hino 341",
+   "vera páscoa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-342-comunhao",
+  "title": "HNC 342 – Comunhão",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 342",
+   "hino 342",
+   "comunhão"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-343-em-memoria",
+  "title": "HNC 343 – Em Memória",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 343",
+   "hino 343",
+   "em memória"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-344-a-ceia-do-senhor",
+  "title": "HNC 344 – A Ceia do Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 344",
+   "hino 344",
+   "a ceia do senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-345-o-pao-do-mundo",
+  "title": "HNC 345 – O Pão do Mundo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 345",
+   "hino 345",
+   "o pão do mundo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-346-a-ceia-do-senhor",
+  "title": "HNC 346 – A Ceia do Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 346",
+   "hino 346",
+   "a ceia do senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-347-o-justo-pelos-injustos",
+  "title": "HNC 347 – O Justo pelos Injustos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 347",
+   "hino 347",
+   "o justo pelos injustos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-348-e-este-o-dia",
+  "title": "HNC 348 – É Este o Dia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 348",
+   "hino 348",
+   "é este o dia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-349-dia-do-senhor",
+  "title": "HNC 349 – Dia do Senhor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 349",
+   "hino 349",
+   "dia do senhor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-350-a-palavra-da-vida",
+  "title": "HNC 350 – A Palavra da Vida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 350",
+   "hino 350",
+   "a palavra da vida"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-352-leitura-bendita",
+  "title": "HNC 352 – Leitura Bendita",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 352",
+   "hino 352",
+   "leitura bendita"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-353-ao-fim-dos-estudos",
+  "title": "HNC 353 – Ao Fim dos Estudos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 353",
+   "hino 353",
+   "ao fim dos estudos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-354-a-escola-dominical",
+  "title": "HNC 354 – A Escola Dominical",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 354",
+   "hino 354",
+   "a escola dominical"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-354a-escola-dominical",
+  "title": "HNC 354-A – Escola Dominical",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 354-A",
+   "hino 354-A",
+   "escola dominical"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-355-oracao-infantil",
+  "title": "HNC 355 – Oração Infantil",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 355",
+   "hino 355",
+   "oração infantil"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-356-jesus-menino",
+  "title": "HNC 356 – Jesus Menino",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 356",
+   "hino 356",
+   "jesus menino"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-357-louvor-infantil",
+  "title": "HNC 357 – Louvor Infantil",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 357",
+   "hino 357",
+   "louvor infantil"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-358-jesus-e-as-criancas",
+  "title": "HNC 358 – Jesus e as Crianças",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 358",
+   "hino 358",
+   "jesus e as crianças"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-359-jesus-me-quer-bem",
+  "title": "HNC 359 – Jesus Me Quer Bem",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 359",
+   "hino 359",
+   "jesus me quer bem"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-360-pequena-luz",
+  "title": "HNC 360 – Pequena Luz",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 360",
+   "hino 360",
+   "pequena luz"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-361-brilhando-com-jesus",
+  "title": "HNC 361 – Brilhando com Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 361",
+   "hino 361",
+   "brilhando com jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-362-brilhando-por-jesus",
+  "title": "HNC 362 – Brilhando por Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 362",
+   "hino 362",
+   "brilhando por jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-363-venham-as-criancas",
+  "title": "HNC 363 – Venham as Crianças",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 363",
+   "hino 363",
+   "venham as crianças"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-364-gracas-a-deus",
+  "title": "HNC 364 – Graças a Deus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 364",
+   "hino 364",
+   "graças a deus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-365-convite-as-criancas",
+  "title": "HNC 365 – Convite às Crianças",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 365",
+   "hino 365",
+   "convite às crianças"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-366-joias-preciosas",
+  "title": "HNC 366 – Jóias Preciosas",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 366",
+   "hino 366",
+   "jóias preciosas"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-367-convite-aos-meninos",
+  "title": "HNC 367 – Convite aos Meninos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 367",
+   "hino 367",
+   "convite aos meninos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-368-despedida",
+  "title": "HNC 368 – Despedida",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 368",
+   "hino 368",
+   "despedida"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-369-a-biblia-para-todos",
+  "title": "HNC 369 – A Bíblia para Todos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 369",
+   "hino 369",
+   "a bíblia para todos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-370-proclamacao",
+  "title": "HNC 370 – Proclamação",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 370",
+   "hino 370",
+   "proclamação"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-371-a-biblia",
+  "title": "HNC 371 – A Bíblia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 371",
+   "hino 371",
+   "a bíblia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-372-o-crente-e-a-biblia",
+  "title": "HNC 372 – O Crente e a Bíblia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 372",
+   "hino 372",
+   "o crente e a bíblia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-373-ano-novo",
+  "title": "HNC 373 – Ano Novo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 373",
+   "hino 373",
+   "ano novo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-374-saudando-o-ano-a-novo",
+  "title": "HNC 374 – Saudando o Ano a Novo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 374",
+   "hino 374",
+   "saudando o ano a novo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-375-ano-velho",
+  "title": "HNC 375 – Ano Velho",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 375",
+   "hino 375",
+   "ano velho"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-376-intercessao-pela-patria",
+  "title": "HNC 376 – Intercessão pela Pátria",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 376",
+   "hino 376",
+   "intercessão pela pátria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-377-a-nacao-para-cristo",
+  "title": "HNC 377 – A Nação para Cristo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 377",
+   "hino 377",
+   "a nação para cristo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-378-oracao-pela-patria",
+  "title": "HNC 378 – Oração pela Pátria",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 378",
+   "hino 378",
+   "oração pela pátria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-379-peticao-pela-patria",
+  "title": "HNC 379 – Petição pela Pátria",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 379",
+   "hino 379",
+   "petição pela pátria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-380-jesus-proteja-a-patria",
+  "title": "HNC 380 – Jesus Proteja a Pátria",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 380",
+   "hino 380",
+   "jesus proteja a pátria"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-381-intercessao-pela-cidade",
+  "title": "HNC 381 – Intercessão pela Cidade",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 381",
+   "hino 381",
+   "intercessão pela cidade"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-382-mocidade-presbiteriana",
+  "title": "HNC 382 – Mocidade Presbiteriana",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 382",
+   "hino 382",
+   "mocidade presbiteriana"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-383-um-novo-mundo",
+  "title": "HNC 383 – Um Novo Mundo",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 383",
+   "hino 383",
+   "um novo mundo"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-384-vamos-com-jesus",
+  "title": "HNC 384 – Vamos com Jesus",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 384",
+   "hino 384",
+   "vamos com jesus"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-385-o-estudante-e-a-biblia",
+  "title": "HNC 385 – O Estudante e a Bíblia",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 385",
+   "hino 385",
+   "o estudante e a bíblia"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-386-testemunho",
+  "title": "HNC 386 – Testemunho",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 386",
+   "hino 386",
+   "testemunho"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-387-combate",
+  "title": "HNC 387 – Combate",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 387",
+   "hino 387",
+   "combate"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-388-mocidade-avante",
+  "title": "HNC 388 – Mocidade, Avante",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 388",
+   "hino 388",
+   "mocidade, avante"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-389-avante-mocidade",
+  "title": "HNC 389 – Avante, Mocidade!",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 389",
+   "hino 389",
+   "avante, mocidade!"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-390-fieis-soldados",
+  "title": "HNC 390 – Fiéis Soldados",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 390",
+   "hino 390",
+   "fiéis soldados"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-391-mocidade-fiel",
+  "title": "HNC 391 – Mocidade Fiel",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 391",
+   "hino 391",
+   "mocidade fiel"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-392-vida-vitoriosa",
+  "title": "HNC 392 – Vida Vitoriosa",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 392",
+   "hino 392",
+   "vida vitoriosa"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-393-uniao-vital",
+  "title": "HNC 393 – União Vital",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 393",
+   "hino 393",
+   "união vital"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-394-perfeito-amor",
+  "title": "HNC 394 – Perfeito Amor",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 394",
+   "hino 394",
+   "perfeito amor"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-395-amor-no-lar",
+  "title": "HNC 395 – Amor no Lar",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 395",
+   "hino 395",
+   "amor no lar"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-396-gracas-pelo-aniversario",
+  "title": "HNC 396 – Graças pelo Aniversário",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 396",
+   "hino 396",
+   "graças pelo aniversário"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-397-por-minha-boa-mae",
+  "title": "HNC 397 – Por Minha Boa Mãe",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 397",
+   "hino 397",
+   "por minha boa mãe"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-398-outra-vez-cantamos",
+  "title": "HNC 398 – Outra Vez Cantamos",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 398",
+   "hino 398",
+   "outra vez cantamos"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-399-termino-do-culto",
+  "title": "HNC 399 – Término do Culto",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 399",
+   "hino 399",
+   "término do culto"
+  ],
+  "fixed": false
+ },
+ {
+  "id": "hnc-400-oracao-por-protecao",
+  "title": "HNC 400 – Oração por Proteção",
+  "sub": "Hinário Novo Cântico",
+  "aliases": [
+   "hnc 400",
+   "hino 400",
+   "oração por proteção"
+  ],
+  "fixed": false
+ }
 ]

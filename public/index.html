@@ -19,6 +19,7 @@
 --fill:light-dark(#0f3b4c,#1d6a85);--fillInk:#ffffff;--acc:#ff7a45;--warn:light-dark(#b4441c,#ff9a70)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
 button,input{font:inherit}
 button{cursor:pointer}
@@ -28,6 +29,9 @@ aside{background:var(--side);color:var(--sideInk);display:flex;flex-direction:co
 aside header{padding:20px 18px 12px}
 aside h2{margin:0 0 10px;font-size:20px;font-weight:700}
 #q{width:100%;padding:11px 14px;border-radius:10px;border:0;background:#ffffff1f;color:var(--sideInk);font-size:16px}
+.kind{display:flex;gap:6px;margin-top:10px}
+.kind button{flex:1;border:0;border-radius:9px;padding:7px 8px;min-height:36px;background:#ffffff14;color:var(--sideInk);font-size:14px;font-weight:600}
+.kind button[aria-pressed=true]{background:var(--sideInk);color:var(--side)}
 #q::placeholder{color:var(--sideMute)}
 .count{font-size:13px;color:var(--sideMute);margin-top:8px}
 #pool{list-style:none;margin:0;padding:0 10px 20px;overflow-y:auto;flex:1}
@@ -167,6 +171,7 @@ body.picking #pickFor{display:flex}
 <div id="pickFor"><span id="pickTxt"></span><button type="button" id="pickX">Cancelar</button></div>
 <h2>Repertório</h2>
 <input id="q" type="search" placeholder="Buscar música" autocomplete="off" aria-label="Buscar música">
+<div class="kind" id="kind" role="group" aria-label="Tipo"><button type="button" data-kind="" aria-pressed="true">Todas</button><button type="button" data-kind="c" aria-pressed="false">Cânticos</button><button type="button" data-kind="h" aria-pressed="false">Hinos</button></div>
 <div class="count" id="count">Carregando músicas…</div>
 <button class="btn" id="addBtn" type="button" hidden>Adicionar música</button>
 </header>
@@ -248,7 +253,7 @@ const fmt=s=>{const d=parse(s);return d.getDate()+' '+MES[d.getMonth()]+' '+d.ge
 const short=s=>{const d=parse(s);return pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+String(d.getFullYear()).slice(2)};
 const today=iso(new Date());
 
-let base=[],extra={},gone=[],editing=null,assets=null,songs=[],byId={},hist={},docs={},db=null,dl=null,sel=null,pick=null,filter='';
+let kind='',base=[],extra={},gone=[],editing=null,assets=null,songs=[],byId={},hist={},docs={},db=null,dl=null,sel=null,pick=null,filter='';
 const hot=window.claude?.hot;
 
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)}
@@ -278,7 +283,8 @@ function ago(d){const days=Math.round((parse(sel)-parse(d))/864e5);return days}
 function renderPool(){
  const q=norm(filter);
  const p=plan(sel);const inUse=new Set(Object.values(p.slots));
- const list=songs.filter(s=>!q||norm(s.title+' '+s.sub+' '+s.aliases.join(' ')).includes(q));
+ const isH=s=>/^HNC \d/i.test(s.title)||s.sub==='Hinário Novo Cântico';
+ const list=songs.filter(s=>(!kind||(kind==='h')===isH(s))&&(!q||norm(s.title+' '+s.sub+' '+s.aliases.join(' ')).includes(q)));
  $('count').textContent=list.length+' de '+songs.length+' músicas com PDF';
  $('pool').innerHTML=list.map(s=>{
   const u=usage(s.id,sel).filter(d=>d<sel);const last=u[u.length-1];
@@ -352,7 +358,8 @@ function merge(){
  const ids=new Set(base.map(s=>s.id)),all=[];
  for(const s of base){const o=extra[s.id];all.push(o?{...s,title:o.title||s.title,sub:o.sub??s.sub,asset:o.asset||undefined,hidden:!!o.hidden,link:o.link||''}:s)}
  for(const id in extra){if(ids.has(id))continue;const o=extra[id];if(o.title&&o.asset)all.push({id,title:o.title,sub:o.sub||'',aliases:[],asset:o.asset,hidden:!!o.hidden,added:true,link:o.link||''})}
- all.sort((x,y)=>norm(x.title).localeCompare(norm(y.title)));
+ const hn=s=>{const m=/^HNC (\d+)(-A)?/i.exec(s.title);return m?+m[1]+(m[2]?.5:0):null};
+ all.sort((x,y)=>{const a=hn(x),b=hn(y);if(a!=null&&b!=null)return a-b;if(a!=null)return 1;if(b!=null)return -1;return norm(x.title).localeCompare(norm(y.title))});
  byId={};all.forEach(s=>byId[s.id]=s);
  songs=all.filter(s=>!s.hidden);gone=all.filter(s=>s.hidden);
 }
@@ -634,6 +641,7 @@ $('pickX').addEventListener('click',()=>{stopPick();setTab('main')});
 
 // events
 $('q').addEventListener('input',e=>{filter=e.target.value;renderPool()});
+$('kind').addEventListener('click',e=>{const b=e.target.closest('[data-kind]');if(!b)return;kind=b.dataset.kind;$('kind').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPool()});
 $('pool').addEventListener('dragstart',e=>{const li=e.target.closest('li');if(!li)return;e.dataTransfer.setData('text/plain',li.dataset.id);e.dataTransfer.effectAllowed='copy'});
 $('goneList').addEventListener('click',e=>{const b=e.target.closest('[data-rs]');if(b)restore(b.dataset.rs)});
 $('pool').addEventListener('click',e=>{if(target&&!e.target.closest('button')){const li=e.target.closest('li');if(li){const k=target;stopPick();put(k,li.dataset.id);setTab('main');requestAnimationFrame(()=>document.querySelector('.slot[data-k='+k+']')?.scrollIntoView({block:'center'}))}return}const vb=e.target.closest('[data-vw]');if(vb){openViewer(vb.dataset.vw);return}const ed=e.target.closest('[data-ed]');if(ed){openDlg(ed.dataset.ed);return}const li=e.target.closest('li');if(!li)return;pick=pick===li.dataset.id?null:li.dataset.id;renderPool();renderSlots()});
