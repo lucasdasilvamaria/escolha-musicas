@@ -489,7 +489,7 @@ async function drawPage(page,canvas,scale,n,flats){
  canvas.width=Math.floor(vp.width);canvas.height=Math.floor(vp.height);
  await page.render({canvasContext:ctx,viewport:vp}).promise;
  if(!n)return 0;
- const tc=await page.getTextContent();let count=0;
+ const tc=await page.getTextContent();let count=0;const parts=[];
  // an item that touches a lyric item on the same line is a word ("A alegria"), not a chord
  const box=tc.items.map(it=>{const t=lib.Util.transform(vp.transform,it.transform);return{x:t[4],y:t[5],e:t[4]+it.width*scale,h:Math.hypot(t[2],t[3]),ok:!!chordTokens(it.str),blank:!it.str.replace(/\[[^\]]*\]/g,'').replace(/\b(?:intro|tom|final|refrão|refrao|parte|ponte|solo)\b/gi,'').replace(/[\s()|:.\-–_\d]|\bx\b/gi,'')}});
  const touches=i=>{const a=box[i];return box.some((b,j)=>j!==i&&!b.ok&&!b.blank&&Math.abs(b.y-a.y)<a.h*0.3&&b.x<a.e+a.h*1.0&&b.e>a.x-a.h*1.0)};
@@ -501,18 +501,30 @@ async function drawPage(page,canvas,scale,n,flats){
   const W=it.width*scale;ctx.font=fh+'px '+fam;
   const full=ctx.measureText(it.str).width||1,k=W/full;
   const x0=tx[4],y=tx[5];
+  // pass 1: measure and sample colour of every original chord
   for(const t of toks){
    const xs=x0+ctx.measureText(it.str.slice(0,t.s)).width*k,xe=x0+ctx.measureText(it.str.slice(0,t.e)).width*k;
    const top=Math.floor(y-fh*0.9),h=Math.ceil(fh*1.15),w=Math.ceil(xe-xs)+2,left=Math.floor(xs)-1;
-   // sample ink colour of the original chord
    let col='#000',bold=false;
    try{const d=ctx.getImageData(left,top,Math.max(w,1),Math.max(h,1)).data;let r=0,g=0,b=0,c=0;
     for(let p=0;p<d.length;p+=4){const l=d[p]+d[p+1]+d[p+2];if(l<540){r+=d[p];g+=d[p+1];b+=d[p+2];c++}}
     if(c){col='rgb('+Math.round(r/c)+','+Math.round(g/c)+','+Math.round(b/c)+')';bold=c/(w*h)>0.22}}catch{}
-   ctx.fillStyle='#fff';ctx.fillRect(left,top,w,h);
-   ctx.fillStyle=col;ctx.font=(bold?'bold ':'')+fh+'px '+fam;ctx.textBaseline='alphabetic';
-   ctx.fillText(trChord(t.t,n,flats),xs,y);count++;
+   parts.push({xs,y,fh,fam,k,top,h,w,left,col,bold,txt:trChord(t.t,n,flats)});
   }
+ }
+ // pass 2: white out all originals, then redraw line by line; a chord that got wider
+ // pushes the next one on the same line to the right, so chords never touch
+ for(const q of parts){ctx.fillStyle='#fff';ctx.fillRect(q.left,q.top,q.w,q.h)}
+ parts.sort((a,b)=>Math.abs(a.y-b.y)<a.fh*0.3?a.xs-b.xs:a.y-b.y);
+ let lineY=null,end=-1e9;
+ for(const q of parts){
+  if(lineY===null||Math.abs(q.y-lineY)>=q.fh*0.3){lineY=q.y;end=-1e9}
+  ctx.font=(q.bold?'bold ':'')+q.fh+'px '+q.fam;ctx.textBaseline='alphabetic';
+  const gap=ctx.measureText(' ').width*q.k||q.fh*0.3;
+  const x=Math.max(q.xs,end+gap),w=ctx.measureText(q.txt).width*q.k;
+  ctx.fillStyle='#fff';ctx.fillRect(Math.floor(x)-1,q.top,Math.ceil(w)+2,q.h);
+  ctx.fillStyle=q.col;ctx.save();ctx.translate(x,q.y);ctx.scale(q.k,1);ctx.fillText(q.txt,0,0);ctx.restore();
+  end=x+w;count++;
  }
  return count;
 }
